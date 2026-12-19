@@ -1,0 +1,4940 @@
+{
+"source": "CSUN class search",
+"checked": "2026-12-18",
+"subjects": [
+"COMP",
+"MATH",
+"PHIL",
+"BIOL",
+"CHEM",
+"GEOG",
+"GEOL",
+"PHYS"
+],
+"terms": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"courses": {
+"BIOL 100": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 100L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 101": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 101EN": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 101L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 102CS": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 102LCS": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 106": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 106L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 107": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 107L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 211": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 212": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 213": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 215": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 215L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 218": [
+"Fall 2023"
+],
+"BIOL 218L": [
+"Fall 2023"
+],
+"BIOL 247L": [
+"Spring 2024",
+"Spring 2025"
+],
+"BIOL 281": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 282": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 292IP": [
+"Spring 2025",
+"Fall 2025"
+],
+"BIOL 306": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026"
+],
+"BIOL 312": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 312L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 313": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2026",
+"Fall 2026"
+],
+"BIOL 313L": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2026",
+"Fall 2026"
+],
+"BIOL 315": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 315L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 316CS": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 316LCS": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 322": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 325": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 325L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 327": [
+"Fall 2025"
+],
+"BIOL 330": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 330L": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 341": [
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 346L": [
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 347L": [
+"Spring 2024",
+"Spring 2025"
+],
+"BIOL 360": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 362": [
+"Fall 2023",
+"Fall 2025"
+],
+"BIOL 362L": [
+"Fall 2023"
+],
+"BIOL 380": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 381": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 382": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 382L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 383": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 383L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 392B": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2026",
+"Fall 2026"
+],
+"BIOL 392F": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 404": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 404L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 406": [
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 406L": [
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 407": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 407L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 410": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 410L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 412": [
+"Spring 2027"
+],
+"BIOL 412L": [
+"Spring 2027"
+],
+"BIOL 413": [
+"Spring 2024"
+],
+"BIOL 413L": [
+"Spring 2024"
+],
+"BIOL 414": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2027"
+],
+"BIOL 414L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2027"
+],
+"BIOL 415": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 415L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 417": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 417L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 418": [
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 418L": [
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 419": [
+"Fall 2023",
+"Fall 2025"
+],
+"BIOL 419L": [
+"Fall 2023",
+"Fall 2025"
+],
+"BIOL 421": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 421L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 422": [
+"Fall 2025"
+],
+"BIOL 422L": [
+"Fall 2025"
+],
+"BIOL 426": [
+"Spring 2026"
+],
+"BIOL 427": [
+"Fall 2023",
+"Fall 2026"
+],
+"BIOL 427A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 427AL": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 427L": [
+"Fall 2023",
+"Fall 2026"
+],
+"BIOL 428": [
+"Spring 2027"
+],
+"BIOL 428L": [
+"Spring 2027"
+],
+"BIOL 429": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2027"
+],
+"BIOL 429L": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2027"
+],
+"BIOL 430": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 430L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 432": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 432L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 433": [
+"Spring 2024",
+"Spring 2027"
+],
+"BIOL 433L": [
+"Spring 2024",
+"Spring 2027"
+],
+"BIOL 434": [
+"Fall 2024"
+],
+"BIOL 434L": [
+"Fall 2024"
+],
+"BIOL 435": [
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 435L": [
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 437": [
+"Spring 2024"
+],
+"BIOL 437L": [
+"Spring 2024"
+],
+"BIOL 439": [
+"Spring 2024",
+"Spring 2026"
+],
+"BIOL 439L": [
+"Spring 2024",
+"Spring 2026"
+],
+"BIOL 441": [
+"Spring 2024",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 441L": [
+"Spring 2024",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 442": [
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 442L": [
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 444": [
+"Spring 2024",
+"Spring 2025"
+],
+"BIOL 446": [
+"Spring 2024",
+"Spring 2026"
+],
+"BIOL 446L": [
+"Spring 2024",
+"Spring 2026"
+],
+"BIOL 447": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026"
+],
+"BIOL 447L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026"
+],
+"BIOL 448": [
+"Spring 2024",
+"Spring 2026"
+],
+"BIOL 449": [
+"Spring 2024",
+"Spring 2026"
+],
+"BIOL 452": [
+"Spring 2025",
+"Fall 2026"
+],
+"BIOL 452L": [
+"Spring 2025",
+"Fall 2026"
+],
+"BIOL 456": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 462": [
+"Fall 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 467": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 467L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 468": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026"
+],
+"BIOL 470": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 470SC": [
+"Spring 2025",
+"Spring 2027"
+],
+"BIOL 471A": [
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 472": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 472L": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 476": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 477": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 477L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 481": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 481L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 482": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2027"
+],
+"BIOL 482L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2027"
+],
+"BIOL 483": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2026"
+],
+"BIOL 483L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2026"
+],
+"BIOL 485": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 485L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 487": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 487L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 489": [
+"Spring 2025"
+],
+"BIOL 490": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 492A": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2027"
+],
+"BIOL 492AA": [
+"Spring 2024"
+],
+"BIOL 492B": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 492BB": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 492C": [
+"Fall 2023",
+"Fall 2025"
+],
+"BIOL 492E": [
+"Spring 2027"
+],
+"BIOL 492H": [
+"Fall 2023",
+"Fall 2026"
+],
+"BIOL 492I": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2027"
+],
+"BIOL 492K": [
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 492L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 492M": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 492N": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 492O": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 492P": [
+"Spring 2026"
+],
+"BIOL 492Q": [
+"Fall 2024"
+],
+"BIOL 492S": [
+"Spring 2024",
+"Spring 2026"
+],
+"BIOL 492T": [
+"Spring 2024",
+"Spring 2026"
+],
+"BIOL 492U": [
+"Spring 2024",
+"Spring 2026"
+],
+"BIOL 492V": [
+"Spring 2024"
+],
+"BIOL 492W": [
+"Spring 2027"
+],
+"BIOL 492Y": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 495A": [
+"Spring 2025",
+"Spring 2026"
+],
+"BIOL 495B": [
+"Fall 2024"
+],
+"BIOL 495C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 495D": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024"
+],
+"BIOL 495E": [
+"Spring 2027"
+],
+"BIOL 497EEA": [
+"Spring 2024"
+],
+"BIOL 497EEB": [
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 497EEC": [
+"Fall 2025"
+],
+"BIOL 498": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 499A": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2027"
+],
+"BIOL 499B": [
+"Spring 2025",
+"Spring 2026"
+],
+"BIOL 502": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 502L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 503": [
+"Fall 2023",
+"Fall 2025"
+],
+"BIOL 503L": [
+"Fall 2023",
+"Fall 2025"
+],
+"BIOL 551": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026"
+],
+"BIOL 551L": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026"
+],
+"BIOL 592S": [
+"Spring 2024",
+"Spring 2026"
+],
+"BIOL 592T": [
+"Spring 2024",
+"Spring 2026"
+],
+"BIOL 615C": [
+"Fall 2023",
+"Spring 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 615F": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 615G": [
+"Spring 2024",
+"Spring 2026"
+],
+"BIOL 655A": [
+"Spring 2024",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"BIOL 655B": [
+"Fall 2023",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 655D": [
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 655E": [
+"Fall 2024"
+],
+"BIOL 691": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026"
+],
+"BIOL 692": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 696A": [
+"Fall 2026"
+],
+"BIOL 696B": [
+"Fall 2024"
+],
+"BIOL 696C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"BIOL 698C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"BIOL 699A": [
+"Fall 2023",
+"Spring 2024",
+"Spring 2025",
+"Fall 2025"
+],
+"BIOL 699C": [
+"Spring 2024",
+"Fall 2024"
+],
+"CHEM 100": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 100L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 101": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 101D": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 101L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 102": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 102D": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 102L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 103": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 103L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 104": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026"
+],
+"CHEM 104L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026"
+],
+"CHEM 107": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 235": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 235L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 292IP": [
+"Fall 2024",
+"Spring 2025"
+],
+"CHEM 321": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 321L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 333": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 333D": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 333L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 334": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 334L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 334R": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 351": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"CHEM 351L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"CHEM 352": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"CHEM 352L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"CHEM 365": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"CHEM 365L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"CHEM 392IP": [
+"Spring 2025"
+],
+"CHEM 401": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"CHEM 401L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"CHEM 403": [
+"Fall 2025",
+"Fall 2026"
+],
+"CHEM 411": [
+"Spring 2024",
+"Fall 2024",
+"Fall 2025"
+],
+"CHEM 411L": [
+"Fall 2024",
+"Fall 2025"
+],
+"CHEM 422": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"CHEM 422L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"CHEM 433": [
+"Spring 2025",
+"Fall 2026"
+],
+"CHEM 433L": [
+"Spring 2025",
+"Fall 2026"
+],
+"CHEM 461": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"CHEM 461L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"CHEM 462": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"CHEM 462L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"CHEM 464": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 464L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 465": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"CHEM 470SC": [
+"Spring 2024",
+"Spring 2026"
+],
+"CHEM 492IP": [
+"Spring 2025"
+],
+"CHEM 495A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 495B": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 499A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025"
+],
+"CHEM 499B": [
+"Fall 2023",
+"Spring 2024"
+],
+"CHEM 500": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"CHEM 502": [
+"Fall 2023",
+"Fall 2026"
+],
+"CHEM 522": [
+"Fall 2024"
+],
+"CHEM 531": [
+"Spring 2024"
+],
+"CHEM 534": [
+"Spring 2025"
+],
+"CHEM 541": [
+"Fall 2025"
+],
+"CHEM 543": [
+"Fall 2023",
+"Spring 2026"
+],
+"CHEM 555": [
+"Spring 2027"
+],
+"CHEM 555L": [
+"Spring 2027"
+],
+"CHEM 564": [
+"Spring 2027"
+],
+"CHEM 565": [
+"Spring 2025"
+],
+"CHEM 566": [
+"Fall 2024"
+],
+"CHEM 567": [
+"Fall 2025"
+],
+"CHEM 567L": [
+"Fall 2025"
+],
+"CHEM 595R": [
+"Spring 2024",
+"Fall 2026"
+],
+"CHEM 595S": [
+"Fall 2023",
+"Spring 2026"
+],
+"CHEM 599A": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2025",
+"Spring 2027"
+],
+"CHEM 599B": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2025",
+"Spring 2027"
+],
+"CHEM 691": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026"
+],
+"CHEM 692": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"CHEM 696A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"CHEM 696B": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 696C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 698A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"CHEM 698B": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 100": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 108": [
+"Fall 2023",
+"Fall 2024"
+],
+"COMP 110": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 110L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 111A": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 111AL": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 111B": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2027"
+],
+"COMP 111BL": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2027"
+],
+"COMP 122": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 122L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 182": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 182L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 222": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 256": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 256L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 282": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 292IP": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026"
+],
+"COMP 310": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 322": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 322L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 324": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 333": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 380": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 380L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 392IP": [
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026"
+],
+"COMP 410": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 424": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026"
+],
+"COMP 429": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 430": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"COMP 440": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 442": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 465": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 465L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 467": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 469": [
+"Spring 2024"
+],
+"COMP 482": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 484": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 484L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 485": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 488": [
+"Spring 2024",
+"Spring 2027"
+],
+"COMP 490": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 490L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 491": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"COMP 491L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"COMP 492": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2027"
+],
+"COMP 492IP": [
+"Fall 2024",
+"Spring 2025",
+"Spring 2026"
+],
+"COMP 494A": [
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 499C": [
+"Fall 2024",
+"Spring 2027"
+],
+"COMP 502": [
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026"
+],
+"COMP 521": [
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 521L": [
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 522": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"COMP 524": [
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 529": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 529L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 535": [
+"Fall 2024",
+"Fall 2026"
+],
+"COMP 535L": [
+"Fall 2024",
+"Fall 2026"
+],
+"COMP 539": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 541": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 542": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 545": [
+"Spring 2026",
+"Spring 2027"
+],
+"COMP 565": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"COMP 569": [
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 582": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 583": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"COMP 584": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 585": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 586": [
+"Fall 2024",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 587": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 589": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"COMP 610": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 615": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 620": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 639": [
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 640": [
+"Spring 2026",
+"Spring 2027"
+],
+"COMP 641": [
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 642": [
+"Fall 2026"
+],
+"COMP 643": [
+"Spring 2026",
+"Spring 2027"
+],
+"COMP 644": [
+"Fall 2026"
+],
+"COMP 646": [
+"Spring 2027"
+],
+"COMP 680": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"COMP 684": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"COMP 696C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"COMP 698C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 101": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 101A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 101AL": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 101HON": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026"
+],
+"GEOG 102": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 103": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 103A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 103AL": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 105": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 107": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 108": [
+"Spring 2025"
+],
+"GEOG 112": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 112L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 150": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 170": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 206": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 206L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 300": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 301": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 304": [
+"Fall 2023",
+"Spring 2024"
+],
+"GEOG 304L": [
+"Fall 2023",
+"Spring 2024"
+],
+"GEOG 305": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 305L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 306": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 306L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 311": [
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 316": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 318": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 321": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 322": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 324": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 326": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 330": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 334": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 340": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Fall 2025"
+],
+"GEOG 350": [
+"Spring 2025"
+],
+"GEOG 351": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 365": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 365L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 366": [
+"Fall 2023",
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 366L": [
+"Fall 2023",
+"Spring 2024",
+"Spring 2025",
+"Spring 2026"
+],
+"GEOG 370": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 375": [
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 392IP": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026"
+],
+"GEOG 404AC": [
+"Spring 2024",
+"Fall 2024"
+],
+"GEOG 404BC": [
+"Spring 2024"
+],
+"GEOG 404D": [
+"Spring 2025",
+"Fall 2026"
+],
+"GEOG 404E": [
+"Fall 2025",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 404EC": [
+"Fall 2023"
+],
+"GEOG 404L": [
+"Spring 2025",
+"Spring 2027"
+],
+"GEOG 404P": [
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 404U": [
+"Spring 2026"
+],
+"GEOG 406": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 406L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 407": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 407L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 408A": [
+"Fall 2026"
+],
+"GEOG 408AL": [
+"Fall 2026"
+],
+"GEOG 408B": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026"
+],
+"GEOG 408BL": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026"
+],
+"GEOG 408D": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 408DL": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 408E": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 408EL": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 409": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 409L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 416": [
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 444": [
+"Fall 2026"
+],
+"GEOG 449": [
+"Fall 2023",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 460": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 460L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 465": [
+"Fall 2024"
+],
+"GEOG 465L": [
+"Fall 2024"
+],
+"GEOG 468": [
+"Spring 2024",
+"Fall 2026"
+],
+"GEOG 468L": [
+"Spring 2024",
+"Fall 2026"
+],
+"GEOG 486": [
+"Fall 2023",
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 490": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 492IP": [
+"Spring 2025"
+],
+"GEOG 494": [
+"Fall 2023",
+"Spring 2024"
+],
+"GEOG 497A": [
+"Fall 2023"
+],
+"GEOG 499C": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 550F": [
+"Spring 2024"
+],
+"GEOG 600": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 610A": [
+"Fall 2026"
+],
+"GEOG 610E": [
+"Fall 2025"
+],
+"GEOG 630A": [
+"Spring 2025",
+"Fall 2026"
+],
+"GEOG 650A": [
+"Fall 2024",
+"Spring 2026"
+],
+"GEOG 650C": [
+"Fall 2023"
+],
+"GEOG 690A": [
+"Spring 2024",
+"Fall 2025",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOG 690B": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 690D": [
+"Spring 2024",
+"Spring 2027"
+],
+"GEOG 690G": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2026"
+],
+"GEOG 690J": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOG 696": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOG 697": [
+"Spring 2024",
+"Spring 2026"
+],
+"GEOG 698": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026"
+],
+"GEOG 698D": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026"
+],
+"GEOG 699A": [
+"Fall 2023",
+"Fall 2024"
+],
+"GEOG 699C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2026",
+"Fall 2026"
+],
+"GEOL 101": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 102": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 106LRS": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 107": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 107L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 110": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 110HON": [
+"Spring 2027"
+],
+"GEOL 112": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 117": [
+"Fall 2023"
+],
+"GEOL 117L": [
+"Fall 2023"
+],
+"GEOL 122": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 123": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 125": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 300": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 301": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 303": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 306": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOL 306L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOL 307": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOL 307L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOL 309": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOL 309L": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"GEOL 310": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOL 310L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOL 313": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOL 314": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 314L": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 324": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 341": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2026"
+],
+"GEOL 341L": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2026"
+],
+"GEOL 362": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 392IP": [
+"Spring 2024",
+"Fall 2025"
+],
+"GEOL 406LRS": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 440": [
+"Fall 2024"
+],
+"GEOL 440L": [
+"Fall 2024"
+],
+"GEOL 456": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 464": [
+"Spring 2024"
+],
+"GEOL 464L": [
+"Spring 2024"
+],
+"GEOL 490": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 498": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"GEOL 499A": [
+"Spring 2024",
+"Fall 2024",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 499B": [
+"Fall 2024",
+"Spring 2027"
+],
+"GEOL 499C": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 502": [
+"Fall 2025",
+"Fall 2026"
+],
+"GEOL 502L": [
+"Fall 2025",
+"Fall 2026"
+],
+"GEOL 522": [
+"Fall 2024",
+"Fall 2026"
+],
+"GEOL 522L": [
+"Fall 2024",
+"Fall 2026"
+],
+"GEOL 523": [
+"Spring 2024"
+],
+"GEOL 523L": [
+"Spring 2024"
+],
+"GEOL 536": [
+"Fall 2026"
+],
+"GEOL 536L": [
+"Fall 2026"
+],
+"GEOL 551": [
+"Spring 2027"
+],
+"GEOL 552": [
+"Fall 2025"
+],
+"GEOL 570VLA": [
+"Spring 2025"
+],
+"GEOL 575": [
+"Fall 2023",
+"Spring 2026"
+],
+"GEOL 575L": [
+"Fall 2023",
+"Spring 2026"
+],
+"GEOL 595P": [
+"Spring 2025"
+],
+"GEOL 595V": [
+"Fall 2023",
+"Spring 2026"
+],
+"GEOL 603": [
+"Spring 2024",
+"Spring 2026"
+],
+"GEOL 694": [
+"Fall 2023",
+"Fall 2025"
+],
+"GEOL 696C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 698C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 699A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 699B": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Fall 2026",
+"Spring 2027"
+],
+"GEOL 699C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 102": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 102L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 103": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 103L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 105": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 105L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 106": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 131": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 131HON": [
+"Fall 2023"
+],
+"MATH 140BUS": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 140SCI": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 141": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 141L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 150A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 150AL": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 150B": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 150BL": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 196BXL": [
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 196CXL": [
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 196SXL": [
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 210": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 211": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 250": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 255A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 255AL": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 255B": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"MATH 255BL": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"MATH 262": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 280": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 296CL": [
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 296G": [
+"Spring 2027"
+],
+"MATH 296LL": [
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 310": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 312": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 320": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 326": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025"
+],
+"MATH 327": [
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 331": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 340": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 351": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 360": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 366": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"MATH 370": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"MATH 382": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 382L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 391": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 392IP": [
+"Spring 2025"
+],
+"MATH 396G": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Spring 2026"
+],
+"MATH 440A": [
+"Fall 2023",
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"MATH 440B": [
+"Spring 2024",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"MATH 443": [
+"Spring 2025"
+],
+"MATH 444": [
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"MATH 445": [
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"MATH 450A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 450B": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"MATH 455": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2026"
+],
+"MATH 460": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025"
+],
+"MATH 462": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 463": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"MATH 480": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"MATH 481A": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 482": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 483": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"MATH 490": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"MATH 493": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"MATH 494": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 499A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 499B": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 499C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 501": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"MATH 540": [
+"Spring 2025",
+"Spring 2026"
+],
+"MATH 541": [
+"Fall 2024",
+"Fall 2025",
+"Spring 2027"
+],
+"MATH 543": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"MATH 544": [
+"Spring 2024"
+],
+"MATH 546": [
+"Fall 2023",
+"Spring 2027"
+],
+"MATH 549E": [
+"Fall 2024",
+"Fall 2026"
+],
+"MATH 550": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"MATH 552": [
+"Fall 2023",
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"MATH 560": [
+"Spring 2024",
+"Spring 2026"
+],
+"MATH 570": [
+"Spring 2026"
+],
+"MATH 581": [
+"Fall 2023",
+"Fall 2025",
+"Spring 2027"
+],
+"MATH 582A": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2026"
+],
+"MATH 582B": [
+"Spring 2024"
+],
+"MATH 582D": [
+"Spring 2027"
+],
+"MATH 592A": [
+"Spring 2024",
+"Spring 2026"
+],
+"MATH 592B": [
+"Fall 2024"
+],
+"MATH 592C": [
+"Spring 2025"
+],
+"MATH 625": [
+"Spring 2026"
+],
+"MATH 655": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2027"
+],
+"MATH 661A": [
+"Spring 2025"
+],
+"MATH 661C": [
+"Spring 2027"
+],
+"MATH 662": [
+"Fall 2024",
+"Fall 2026"
+],
+"MATH 680A": [
+"Fall 2025"
+],
+"MATH 697A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 697C": [
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"MATH 698A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 698B": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 698C": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 699A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 699B": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 699C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"MATH 91B": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026"
+],
+"MATH 91C": [
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026"
+],
+"MATH 91S": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026"
+],
+"PHIL 100": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHIL 110": [
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHIL 135": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHIL 140": [
+"Spring 2026",
+"Spring 2027"
+],
+"PHIL 150": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHIL 164": [
+"Fall 2025",
+"Fall 2026"
+],
+"PHIL 165": [
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Fall 2026"
+],
+"PHIL 170": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHIL 180": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHIL 200": [
+"Fall 2023",
+"Spring 2024"
+],
+"PHIL 201": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHIL 202": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHIL 210": [
+"Fall 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHIL 230": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHIL 240": [
+"Fall 2023",
+"Fall 2024"
+],
+"PHIL 250": [
+"Fall 2023",
+"Spring 2026",
+"Spring 2027"
+],
+"PHIL 260": [
+"Spring 2024",
+"Fall 2024",
+"Fall 2025"
+],
+"PHIL 265": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHIL 280": [
+"Spring 2024"
+],
+"PHIL 297": [
+"Fall 2026",
+"Spring 2027"
+],
+"PHIL 305": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHIL 305HON": [
+"Spring 2026"
+],
+"PHIL 314": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHIL 317": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHIL 324": [
+"Fall 2025",
+"Fall 2026"
+],
+"PHIL 325": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHIL 329": [
+"Fall 2026"
+],
+"PHIL 330": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Fall 2025"
+],
+"PHIL 332": [
+"Fall 2025",
+"Spring 2027"
+],
+"PHIL 333": [
+"Spring 2025"
+],
+"PHIL 337": [
+"Spring 2024"
+],
+"PHIL 343": [
+"Spring 2024"
+],
+"PHIL 344": [
+"Fall 2024"
+],
+"PHIL 348": [
+"Spring 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHIL 349": [
+"Fall 2026"
+],
+"PHIL 350": [
+"Fall 2024",
+"Spring 2026"
+],
+"PHIL 352": [
+"Fall 2023",
+"Spring 2025",
+"Fall 2026"
+],
+"PHIL 353": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHIL 354": [
+"Fall 2023",
+"Fall 2025",
+"Fall 2026"
+],
+"PHIL 355": [
+"Spring 2024",
+"Fall 2025",
+"Spring 2027"
+],
+"PHIL 360": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026"
+],
+"PHIL 365": [
+"Fall 2024",
+"Fall 2026"
+],
+"PHIL 380": [
+"Fall 2023",
+"Fall 2025",
+"Spring 2027"
+],
+"PHIL 385": [
+"Spring 2027"
+],
+"PHIL 391": [
+"Fall 2025",
+"Spring 2027"
+],
+"PHIL 396G": [
+"Fall 2023"
+],
+"PHIL 401": [
+"Spring 2025"
+],
+"PHIL 402": [
+"Fall 2024"
+],
+"PHIL 403": [
+"Spring 2024"
+],
+"PHIL 406": [
+"Fall 2023"
+],
+"PHIL 409A": [
+"Fall 2025"
+],
+"PHIL 409B": [
+"Fall 2026"
+],
+"PHIL 423": [
+"Spring 2026"
+],
+"PHIL 431": [
+"Fall 2024"
+],
+"PHIL 439": [
+"Spring 2026"
+],
+"PHIL 445": [
+"Fall 2023",
+"Spring 2027"
+],
+"PHIL 446": [
+"Fall 2023",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHIL 447": [
+"Spring 2027"
+],
+"PHIL 450": [
+"Fall 2026"
+],
+"PHIL 452": [
+"Spring 2024",
+"Fall 2025"
+],
+"PHIL 455": [
+"Spring 2024"
+],
+"PHIL 460": [
+"Fall 2024",
+"Fall 2025"
+],
+"PHIL 492IP": [
+"Spring 2024"
+],
+"PHIL 495": [
+"Fall 2023",
+"Spring 2025",
+"Fall 2026"
+],
+"PHIL 497": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHYS 100A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 100AL": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 100B": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 100BL": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 111": [
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 220A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 220AL": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 220B": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 220BL": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 225": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHYS 226": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 227": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHYS 227L": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHYS 301": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 305": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 305L": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 311": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 331": [
+"Fall 2023",
+"Spring 2024",
+"Spring 2025",
+"Spring 2026"
+],
+"PHYS 365": [
+"Fall 2023",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHYS 366": [
+"Spring 2024",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 375": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHYS 376": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 389": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 402": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHYS 410": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHYS 420": [
+"Fall 2023",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHYS 431": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 451": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 465": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 466": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHYS 480": [
+"Fall 2023",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 489": [
+"Spring 2027"
+],
+"PHYS 490": [
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 493": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 495A": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 495B": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 495C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 496QC": [
+"Fall 2024",
+"Spring 2026"
+],
+"PHYS 497": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHYS 498": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 499A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 499B": [
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 499C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 600": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 601": [
+"Fall 2024",
+"Fall 2025"
+],
+"PHYS 610": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHYS 630": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHYS 640": [
+"Spring 2026"
+],
+"PHYS 650": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 651": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Spring 2027"
+],
+"PHYS 696A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 696B": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 696C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 697": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 698C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 698D": [
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 698E": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 698F": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 699A": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 699B": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 699C": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 699D": [
+"Fall 2023",
+"Spring 2024",
+"Fall 2024",
+"Spring 2025",
+"Fall 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+],
+"PHYS 699E": [
+"Fall 2023",
+"Fall 2024",
+"Fall 2025",
+"Fall 2026"
+],
+"PHYS 699F": [
+"Spring 2024",
+"Spring 2025",
+"Spring 2026",
+"Fall 2026",
+"Spring 2027"
+]
+}
+}

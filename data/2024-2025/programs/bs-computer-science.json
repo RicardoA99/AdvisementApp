@@ -1,0 +1,36 @@
+{
+  "id": "bs-computer-science", "name": "Computer Science, B.S.",
+  "department": "Computer Science", "college": "Engineering and Computer Science",
+  "dprCode": "COMP SCI", "totalUnits": 120, "minGrade": "C-",
+  "source": "https://catalog.csun.edu/archive/2024/academics/comp/programs/bs-computer-science/",
+  "roadMap": "https://catalog.csun.edu/resource/road-map/comp",
+  "groups": [
+    {"id": "lower", "name": "Lower division core", "items": [
+      {"id": "intro", "name": "Intro programming", "options": [["COMP 110/L"], ["COMP 111A/L", "COMP 111B/L"]]},
+      {"options": [["COMP 122/L"]]}, {"options": [["COMP 182/L"]]}, {"options": [["COMP 222"]]},
+      {"options": [["COMP 256/L"]]}, {"options": [["COMP 282"]]}, {"options": [["MATH 150A"]]},
+      {"options": [["MATH 150B"]]}, {"options": [["MATH 262"]]}, {"options": [["PHIL 230"]]}]},
+    {"id": "science", "name": "Science electives", "items": [
+      {"id": "life", "name": "Life science with lab",
+       "options": [["BIOL 106+BIOL 106L"], ["BIOL 107+BIOL 107L"], ["GEOL 110+GEOL 112"]]},
+      {"id": "physical", "name": "Physical science with lab",
+       "options": [["GEOG 101+GEOG 102"], ["GEOG 103+GEOG 105"], ["GEOL 101+GEOL 102"], ["GEOL 110+GEOL 112"],
+                   ["PHYS 220A+PHYS 220AL"], ["CHEM 101+CHEM 101D+CHEM 101L"]]}]},
+    {"id": "upper", "name": "Upper division core", "items": [
+      {"options": [["COMP 310"]]}, {"options": [["COMP 322/L"]]}, {"options": [["COMP 324"]]},
+      {"options": [["COMP 333"]]}, {"options": [["COMP 380/L"]]},
+      {"id": "algorithms", "name": "Algorithms", "options": [["COMP 482"], ["MATH 482"]]},
+      {"options": [["COMP 490/L"]]}, {"options": [["COMP 491/L"]]}, {"options": [["MATH 340"]]}]},
+    {"id": "electives", "name": "Senior electives", "elective": {
+      "units": 15, "subject": "COMP", "min": 400, "max": 599,
+      "exclude": ["COMP 482", "COMP 490/L", "COMP 491/L", "COMP 492", "COMP 494A-C", "COMP 499A-C", "COMP 502"],
+      "include": ["MATH 481A"], "planPrereq": "COMP 380/L"}}
+  ],
+  "notes": [
+    "Your major requirements come from the 2024-2025 catalog. Prerequisites and units for courses you still need come from the 2026-2027 catalog, because that is what you register under.",
+    "At least 18 units of the required upper division courses must be taken at CSUN.",
+    "Transfer courses need a C or better to count toward the major.",
+    "You must be admitted to the major before taking upper division COMP courses.",
+    "GEOL 110 and GEOL 112 can fill only one of the two science requirements."
+  ]
+}

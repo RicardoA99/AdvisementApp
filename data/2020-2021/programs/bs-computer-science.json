@@ -1,0 +1,39 @@
+{
+  "id": "bs-computer-science", "name": "Computer Science, B.S.",
+  "department": "Computer Science", "college": "Engineering and Computer Science",
+  "dprCode": "COMP SCI", "totalUnits": 120, "minGrade": "C-",
+  "source": "https://catalog.csun.edu/archive/2020/academics/comp/programs/bs-computer-science/",
+  "roadMap": "https://catalog.csun.edu/resource/road-map/2020/computer-science-2020/",
+  "groups": [
+    {"id": "lower", "name": "Lower division core", "items": [
+      {"options": [["COMP 110/L"]]}, {"options": [["COMP 122/L"]]}, {"options": [["COMP 182/L"]]}, {"options": [["COMP 222"]]},
+      {"options": [["COMP 256/L"]]}, {"options": [["COMP 282"]]}, {"options": [["MATH 150A"]]},
+      {"options": [["MATH 150B"]]}, {"options": [["MATH 262"]]}, {"options": [["PHIL 230"]]}]},
+    {"id": "science", "name": "Science electives", "items": [
+      {"id": "sequence", "name": "Science sequence",
+       "options": [["BIOL 106+BIOL 106L", "BIOL 107+BIOL 107L"], ["PHYS 220A+PHYS 220AL", "PHYS 220B+PHYS 220BL"],
+                   ["CHEM 101+CHEM 101L", "CHEM 102+CHEM 102L"]]},
+      {"id": "extra", "name": "One more science with lab",
+       "options": [["GEOG 101+GEOG 102"], ["GEOG 103+GEOG 105"], ["GEOL 101+GEOL 102"], ["GEOL 110+GEOL 112"],
+                   ["PHYS 220A+PHYS 220AL"], ["BIOL 106+BIOL 106L"], ["CHEM 101+CHEM 101L"]]}]},
+    {"id": "upper", "name": "Upper division core", "items": [
+      {"options": [["COMP 310"]]}, {"options": [["COMP 322/L"]]}, {"options": [["COMP 333"]]}, {"options": [["COMP 380/L"]]},
+      {"id": "algorithms", "name": "Algorithms", "options": [["COMP 482"], ["MATH 482"]]},
+      {"options": [["COMP 490/L"]]},
+      {"id": "senior2", "name": "Senior project, second term", "options": [["COMP 491/L"], ["COMP 491L"]]},
+      {"id": "stats", "name": "Probability or statistics", "options": [["MATH 340"], ["MATH 341"]]}]},
+    {"id": "electives", "name": "Senior electives", "elective": {
+      "units": 15, "subject": "COMP", "min": 400, "max": 599,
+      "exclude": ["COMP 482", "COMP 490/L", "COMP 491L", "COMP 491/L", "COMP 494A-C", "COMP 499A-C", "COMP 502", "COMP 505"],
+      "include": ["MATH 481A"], "planPrereq": "COMP 380/L"}}
+  ],
+  "notes": [
+    "Your requirements come from the 2020-2021 catalog. Prerequisites and units for courses you still need come from the 2026-2027 catalog, because that is what you register under.",
+    "Some required courses have changed units since 2020: COMP 122/L was 2 units, COMP 490/L was 4, and COMP 491L was 1 unit where COMP 491/L is now 3. Ask your advisor how the change affects you.",
+    "The 2020 catalog requires the Upper Division Writing Proficiency Exam before COMP 490/L. Current COMP prerequisites no longer mention it. Ask your advisor whether it applies to you.",
+    "COMP 324 is required in the current catalog but not in yours. It is now a prerequisite for some electives.",
+    "CHEM 101 and CHEM 102 now also require CHEM 101D and CHEM 102D.",
+    "At least 18 units of the required upper division courses must be taken at CSUN.",
+    "Transfer courses need a C or better to count toward the major."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Plan J",
+  "courseAreas": {"COMP 310": ["2U"], "COMP 110/L": ["LL"], "COMP 111B/L": ["LL"]},
+  "areas": [
+    {"id": "1A", "name": "English Composition", "need": 3, "basic": true},
+    {"id": "1B", "name": "Critical Thinking", "need": 3, "basic": true},
+    {"id": "1C", "name": "Oral Communication", "need": 3, "basic": true},
+    {"id": "2", "name": "Mathematical Concepts", "need": 3, "basic": true},
+    {"id": "2U", "name": "Upper division Math or Science", "need": 3, "upper": true, "also": ["5U"]},
+    {"id": "3A", "name": "Arts", "need": 3},
+    {"id": "3B", "name": "Humanities", "need": 3},
+    {"id": "4", "name": "Social and Behavioral Sciences", "need": 6},
+    {"id": "4AB", "name": "U.S. and California Government", "need": 3},
+    {"id": "5A", "name": "Physical Science", "need": 3},
+    {"id": "5B", "name": "Biological Science", "need": 3},
+    {"id": "5C", "name": "Science Lab", "need": 1},
+    {"id": "F", "name": "Comparative Cultural Studies", "need": 6, "transferNeed": 3},
+    {"id": "AH", "name": "American History (campus)", "need": 3, "campus": true},
+    {"id": "LL", "name": "Lifelong Learning (campus)", "need": 3, "campus": true}
+  ],
+  "upperDivision": {"name": "Upper division GE from Areas 3, 4, F", "units": 6, "planOrder": ["F", "4", "3B", "3A"],
+    "groups": [{"areas": ["3A", "3B"], "max": 3}, {"areas": ["4"], "max": 3}, {"areas": ["F"], "max": 6}]},
+  "checks": [
+    {"tag": "ES", "name": "Ethnic Studies course", "scope": "any", "advice": "Make one of your GE courses an Ethnic Studies (ES) course. It can count for its GE area at the same time."},
+    {"tag": "IC", "name": "Information Competence: Basic Skills", "scope": "basic", "advice": "Choose an Information Competence (IC) course for one Basic Skills area."},
+    {"tag": "IC", "name": "Information Competence: other subject", "scope": "other", "advice": "Choose an Information Competence (IC) course for one GE area outside Basic Skills."}
+  ]
+}

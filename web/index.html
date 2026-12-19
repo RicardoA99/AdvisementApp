@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSUN Degree Advisor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <h1>Degree Advisor</h1>
+    <span class="pickers"><label>Program <select id="program"></select></label>
+    <label>GE year <select id="geyear"></select></label></span>
+  </div>
+  <nav class="wrap" aria-label="Sections">
+    <button data-tab="progress">Progress</button>
+    <button data-tab="courses">My courses</button>
+    <button data-tab="map">Course map</button>
+    <button data-tab="schedule">Next term schedule</button>
+    <button data-tab="plan">Semester plan</button>
+  </nav>
+</header>
+<main class="wrap">
+  <p id="error" role="alert" hidden></p>
+  <section id="progress"></section>
+  <section id="courses" hidden></section>
+  <section id="map" hidden></section>
+  <section id="schedule" hidden></section>
+  <section id="plan" hidden></section>
+</main>
+<footer class="wrap">
+  <p>A student project, not an official CSUN service. Confirm decisions with your advisor and your official DPR.
+  <a id="source" rel="noreferrer">Catalog requirements</a> · <a id="roadmap" rel="noreferrer">Official road map</a></p>
+  <p>Your course list is saved only in this browser. The server uses it, and any report you upload, to work out each answer and does not keep them.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

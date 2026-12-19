@@ -1,0 +1,58 @@
+PREPARED: 01/02/30 - 02:03 PM
+                                                     GRADUATION DATE: 05/21/31
+PROGRAM CODE: COMP SCI                                    CATALOG YEAR: 2024
+DEGREE PROGRESS REPORT
+                                  COMPUTER SCIENCE
+         **** GENERAL EDUCATION PLAN G ****
+         2020 GE CATALOG YEAR
+
+OK        TRANSFER SECTION A ENGLISH LANGUAGE
+          HAS BEEN MET THROUGH CERTIFICATION
+
+NO        TRANSFER SECTION E LIFELONG LEARNING
+
+OK        SECTION C3 AMERICAN HISTORY REQUIREMENT MET
+     +
+         Term Course       Credits Grade   Title
+         28WI HIST 270AP       3.0 EX      SAMPLE EXAM
+
+                                     Page 2 of 9
+OK        SECTION D3 CONSTITUTION OF THE UNITED STATES AND
+     +    D3 CONSTITUTION OF THE UNITED STATES
+          28FA POLS 155       3.0 B       SAMPLE GOVERNMENT
+                                          XXCC: POLS     M03
+     +    D4 CALIFORNIA STATE AND LOCAL GOVERNMENT
+          28FA POLS 155       3.0 B       SAMPLE GOVERNMENT
+                                          XXCC: POLS     M03
+
+NO TRANSFER GRADE LOWER THAN A "C" WILL BE ACCEPTED
+
+IP         COMPUTER SCIENCE LOWER DIVISION CORE REQUIREMENTS MET
+          Term Course        Credits Grade        Title
+          28SP COMP 110          2.0 C            SAMPLE ONE
+                                                  XXCC: CS        M1
+          28SP COMP 110L         1.0 B            SAMPLE ONE
+                                                  XXCC: CS        M1
+          29FA COMP 122          3.0 B+           SAMPLE TWO
+          29FA COMP 182          3.0 A            SAMPLE WITHOUT LAB
+          29FA COMP 282          3.0 IP           SAMPLE THREE
+          29FA COMP 380          2.0 A            SAMPLE FOUR
+          29FA COMP 380L         1.0 IP           SAMPLE FOUR LAB
+
+        Term Course            Credits Grade          Title
+        29FA COMP 122L             1.0 A-             SAMPLE TWO LAB
+        28SP COMP 1T0001           3.0 C              SAMPLE TRANSFER
+                                                      XXCC: CS        M15W
+        28WI CHEM 997AP            3.0 EX             SAMPLE EXAM
+        29SP PHIL 150              3.0 ZZ             SAMPLE ODD GRADE
+
+IP EARNED:      25.0 UNITS
+  IN-PROGRESS           6.0 UNITS
+
+        NO MORE THAN 70 UNITS FROM A COMMUNITY COLLEGE
+
+         Term Course         Credits Grade    Title
+         27FA COMP 110           0.0 D     >R SAMPLE ONE
+                                              XXCC: CS       M1
+         28SP MATH 262           0.0 W        SAMPLE DROPPED
+         27FA NON TRANSFER       0.5 CR        SAMPLE BRIDGE

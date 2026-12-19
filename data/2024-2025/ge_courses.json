@@ -1,0 +1,6022 @@
+[
+{
+"id": "AAS 100",
+"title": "Introduction to Asian American Studies",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AAS 113B",
+"title": "Approaches to University Writing B",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "AAS 114B",
+"title": "Approaches to University Writing B",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "AAS 115",
+"title": "Approaches to University Writing",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "AAS 151",
+"title": "Fundamentals of Public Speaking",
+"units": 3,
+"areas": [
+"A1"
+],
+"tags": []
+},
+{
+"id": "AAS 201",
+"title": "Race, Racism and Critical Thinking",
+"units": 3,
+"areas": [
+"A3"
+],
+"tags": []
+},
+{
+"id": "AAS 210",
+"title": "History of Asians in America",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AAS 220",
+"title": "Survey of Asian American Literature",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AAS 230",
+"title": "Asian Americans and the Media",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AAS 311",
+"title": "Research Methods in Asian American Studies",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AAS 321",
+"title": "Asian American Fiction",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AAS 340",
+"title": "Asian American Women",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AAS 345",
+"title": "Contemporary Issues in Asian American Studies",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AAS 347",
+"title": "Asian American Politics and the Law",
+"units": 3,
+"areas": [
+"D3"
+],
+"tags": []
+},
+{
+"id": "AAS 350",
+"title": "Asian American Personality and Mental Health",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "AAS 355",
+"title": "Biracial and Multiracial Identity",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AAS 360",
+"title": "Asian American Immigration–Global Perspective",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AAS 362",
+"title": "Asian Pacific Islander Desi American Experience",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AAS 390/F",
+"title": "Asian American Communities: Field Practicum",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AAS 440",
+"title": "Urbanization and Asian American Communities",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AAS 453",
+"title": "Asian American Families",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AAS 455",
+"title": "Asian American Sexuality",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 100",
+"title": "Introduction to Black Studies and Culture",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 113B",
+"title": "Approaches to University Writing B",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "AFRS 114B",
+"title": "Approaches to University Writing B",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "AFRS 115",
+"title": "Approaches to University Writing",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "AFRS 151",
+"title": "Freshman Speech Communication",
+"units": 3,
+"areas": [
+"A1"
+],
+"tags": []
+},
+{
+"id": "AFRS 161",
+"title": "American Political Institutions: A Black Perspective",
+"units": 3,
+"areas": [
+"D3"
+],
+"tags": []
+},
+{
+"id": "AFRS 168",
+"title": "Introduction to the African Diaspora",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 171",
+"title": "Classical African Civilization",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 201",
+"title": "Economics of the African-American Community I",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 204",
+"title": "Race and Critical Thinking",
+"units": 3,
+"areas": [
+"A3"
+],
+"tags": []
+},
+{
+"id": "AFRS 220",
+"title": "Psychological Environment of the African-American",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 221",
+"title": "Social Environment of the African-American",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 226",
+"title": "Traditional African Cultures",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "AFRS 245",
+"title": "African-American Literature Since 1930",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 246",
+"title": "Introduction to African-American Drama",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 271",
+"title": "African-American History to 1865",
+"units": 3,
+"areas": [
+"C3"
+],
+"tags": []
+},
+{
+"id": "AFRS 272",
+"title": "African-American History Since 1865",
+"units": 3,
+"areas": [
+"C3"
+],
+"tags": []
+},
+{
+"id": "AFRS 280",
+"title": "Workshop in Creative Writing for Minority Students",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "AFRS 300",
+"title": "Contemporary Issues in the African-American Community",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "AFRS 304",
+"title": "Health and Wellness in Africana Communities",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 320",
+"title": "African-American Personality Development",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 322",
+"title": "African-American Family",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 324",
+"title": "The Black Woman in Contemporary Times",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 325",
+"title": "The Black Man in Contemporary Times",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 337",
+"title": "Black Images on the Silver Screen",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "AFRS 343",
+"title": "Film, Literature and Society in Africa",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 344",
+"title": "Literature of the Caribbean and African Experience",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "AFRS 346",
+"title": "Contemporary Black Female Writers",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "AFRS 351",
+"title": "The Black Aesthetic",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 352",
+"title": "The Black Novel",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 361",
+"title": "African-American Politics",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "AFRS 362",
+"title": "Diversity and Public Policy",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 366",
+"title": "Colonialism in Africa",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 367",
+"title": "African American Social Movements",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AFRS 420",
+"title": "The Black Child",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AIS 101",
+"title": "Introduction to American Indian Studies",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AIS 210",
+"title": "Thinking About Knowing",
+"units": 3,
+"areas": [
+"A3"
+],
+"tags": []
+},
+{
+"id": "AIS 222",
+"title": "Gender, Sexuality, and American Indian Communities",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AIS 250",
+"title": "American Indians and U.S. History",
+"units": 3,
+"areas": [
+"C3"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AIS 301",
+"title": "American Indians and Popular Culture",
+"units": 3,
+"areas": [
+"C2",
+"E"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "AIS 304",
+"title": "American Indian Law and Policy",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "AIS 318",
+"title": "American Indian Literature",
+"units": 3,
+"areas": [
+"C2",
+"F"
+],
+"tags": []
+},
+{
+"id": "AIS 333",
+"title": "American Indian Philosophy",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ANTH 108",
+"title": "Latin American Cultures",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ANTH 150",
+"title": "The Human Adventure: Introduction to Anthropology",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ANTH 151",
+"title": "Introduction to Biological Anthropology",
+"units": 3,
+"areas": [
+"B2",
+"D1"
+],
+"tags": []
+},
+{
+"id": "ANTH 152",
+"title": "Introduction to Cultural Anthropology",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ANTH 153",
+"title": "Temples, Tombs and Treasures? An Introduction to Archaeology",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ANTH 212",
+"title": "Anthropology of Sex",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ANTH 222",
+"title": "Visions of the Sacred",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "ANTH 232",
+"title": "Expressive Culture",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "ANTH 250",
+"title": "Archaeology of Warfare",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ANTH 262",
+"title": "Forensic Anthropology",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ANTH 302",
+"title": "Introduction to Applied Anthropology",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ANTH 305",
+"title": "Individual and Culture",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ANTH 308",
+"title": "Gender and Culture",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ANTH 310",
+"title": "Language in Culture: Anthropological Linguistics",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ANTH 315",
+"title": "World Cultures and Societies",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ANTH 319",
+"title": "World Prehistory",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ANTH 326",
+"title": "Introduction to Folklore",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "ANTH 341",
+"title": "Bones: An Introduction to the Study of Human Remains",
+"units": 3,
+"areas": [
+"B5",
+"D1"
+],
+"tags": []
+},
+{
+"id": "ANTH 345",
+"title": "Anthropology of the Contemporary United States",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ARAB 101",
+"title": "Elementary Arabic I",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ARAB 102",
+"title": "Elementary Arabic II",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ARMN 101",
+"title": "Elementary Armenian I",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ARMN 102",
+"title": "Elementary Armenian II",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ARMN 310",
+"title": "Armenian Culture",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ARMN 360",
+"title": "Changing Roles of Armenian Women",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ART 100/L",
+"title": "Introduction to Art Processes and Lab",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "ART 110",
+"title": "World Arts: The Western Tradition",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "ART 112",
+"title": "World Arts: Africa, Oceania and the Americas",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ART 114",
+"title": "World Arts: Asia",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "ART 124A",
+"title": "Drawing I",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "ART 140",
+"title": "Beginning Two-Dimensional Design",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "ART 141",
+"title": "Beginning Three-Dimensional Design",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "ART 151",
+"title": "Photography as Art",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "ART 201",
+"title": "Introduction to Web Art",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "ART 305",
+"title": "Art and Mass Culture",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "ART 315",
+"title": "World Perspectives in Art History",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "ASTR 152",
+"title": "Elementary Astronomy",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "ASTR 154",
+"title": "Elementary Astronomy",
+"units": 2,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "ASTR 154L",
+"title": "Observational Astronomy Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "ASTR 352",
+"title": "Current Developments in Astronomy",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "BIOL 100",
+"title": "Introductory Biology",
+"units": 2,
+"areas": [
+"B2"
+],
+"tags": []
+},
+{
+"id": "BIOL 100L",
+"title": "Introductory Biology Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "BIOL 101",
+"title": "General Biology",
+"units": 3,
+"areas": [
+"B2"
+],
+"tags": []
+},
+{
+"id": "BIOL 101L",
+"title": "General Biology Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "BIOL 106",
+"title": "Biological Principles I",
+"units": 3,
+"areas": [
+"B2"
+],
+"tags": []
+},
+{
+"id": "BIOL 106L",
+"title": "Biological Principles I Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "BIOL 107",
+"title": "Biological Principles II",
+"units": 3,
+"areas": [
+"B2"
+],
+"tags": []
+},
+{
+"id": "BIOL 107L",
+"title": "Biological Principles II Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "BIOL 218",
+"title": "Microbes and People",
+"units": 2,
+"areas": [
+"B2"
+],
+"tags": []
+},
+{
+"id": "BIOL 218L",
+"title": "Microbes and People Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "BIOL 292",
+"title": "Wild SoCal",
+"units": 2,
+"areas": [
+"B2"
+],
+"tags": []
+},
+{
+"id": "BIOL 292L",
+"title": "Field Studies in Biology – Wild SoCal",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "BIOL 306",
+"title": "In the Light of Evolution",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": []
+},
+{
+"id": "BIOL 323",
+"title": "Plants and Animals of Southern California",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": []
+},
+{
+"id": "BIOL 324",
+"title": "The World of the Dinosaurs",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": []
+},
+{
+"id": "BIOL 325",
+"title": "Life in the Sea",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "BIOL 327",
+"title": "Ecology and People",
+"units": 3,
+"areas": [
+"B5",
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "BIOL 341",
+"title": "Human Pregnancy and Embryology",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": []
+},
+{
+"id": "BIOL 362",
+"title": "Genetics and Society",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "BIOL 366",
+"title": "Biology of Disease",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "BIOL 375",
+"title": "Emerging Issues in Regenerative Medicine",
+"units": 3,
+"areas": [
+"B5",
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "BLAW 280",
+"title": "Business Law I",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "BLAW 368",
+"title": "Law, Business and Ethics",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "BLAW 391",
+"title": "Women and the Law",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "BUS 104",
+"title": "Introduction to Business",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "CADV 150",
+"title": "Foundations of Child and Adolescent Development",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "CADV 310",
+"title": "Developmental Impacts of Abuse and Neglect",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "CADV 320",
+"title": "Parenting for Social Justice",
+"units": 3,
+"areas": [
+"D1",
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "CAS 100",
+"title": "Introduction to Central American Studies",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CAS 102",
+"title": "The Salvadoran Experience",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CAS 113B",
+"title": "Approaches to University Writing B",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "CAS 114B",
+"title": "Approaches to University Writing B",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "CAS 115",
+"title": "Approaches to University Writing",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "CAS 151",
+"title": "Fundamentals of Public Speaking",
+"units": 3,
+"areas": [
+"A1"
+],
+"tags": []
+},
+{
+"id": "CAS 201",
+"title": "Survey of Central American Literature",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CAS 202",
+"title": "Survey of Central American Visual, Installation and Performance Arts",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CAS 270/F",
+"title": "Fieldwork in Central American Communities",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "CAS 309",
+"title": "Ancient to Pre-Modern History of the Central American People",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CAS 310",
+"title": "Modern History of the Central American People",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CAS 311",
+"title": "The Central American Diaspora",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CAS 365",
+"title": "Changing Roles of Central American Women",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CAS 368",
+"title": "Central American Revolutionary Movements",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CAS 369",
+"title": "Contemporary Social Movements in Central America",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CCE 200",
+"title": "Introduction to Civic and Community Engagement",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "CD 133",
+"title": "Survey of Communication Disorders",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "CD 361",
+"title": "Language Development in Children",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "CHEM 100",
+"title": "Principles of Chemistry",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "CHEM 100L",
+"title": "Principles of Chemistry Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "CHEM 101",
+"title": "General Chemistry I",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "CHEM 101L",
+"title": "General Chemistry I Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "CHEM 102",
+"title": "General Chemistry II",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "CHEM 102L",
+"title": "General Chemistry II Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "CHEM 103",
+"title": "Introductory Chemistry I",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "CHEM 103L",
+"title": "Introductory Chemistry I Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "CHEM 104",
+"title": "Introductory Chemistry II",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "CHEM 104L",
+"title": "Introductory Chemistry II Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "CHEM 110",
+"title": "Chemistry in Action",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "CHEM 110L",
+"title": "Chemistry in Action Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "CHIN 101",
+"title": "Elementary Mandarin Chinese I",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "CHIN 102",
+"title": "Elementary Mandarin Chinese II",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "CHS 100",
+"title": "Chicana/o Culture",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 101",
+"title": "Spanish for Heritage Speakers I",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "CHS 102",
+"title": "Spanish for Heritage Speakers II",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "CHS 111",
+"title": "The Chicana/o and the Arts",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 113B",
+"title": "Approaches to University Writing B",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "CHS 114B",
+"title": "Approaches to University Writing B",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "CHS 115",
+"title": "Approaches to University Writing",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "CHS 151",
+"title": "Freshman Speech Communication",
+"units": 3,
+"areas": [
+"A1"
+],
+"tags": []
+},
+{
+"id": "CHS 201",
+"title": "Survey of Mexican Literature in Translation",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 202",
+"title": "Race, Racism and Critical Thinking",
+"units": 3,
+"areas": [
+"A3"
+],
+"tags": []
+},
+{
+"id": "CHS 245",
+"title": "History of the Americas",
+"units": 3,
+"areas": [
+"C3"
+],
+"tags": []
+},
+{
+"id": "CHS 246",
+"title": "Contemporary Issues of the Chicana",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 260",
+"title": "Constitutional Issues and the Chicana/o",
+"units": 3,
+"areas": [
+"D3"
+],
+"tags": []
+},
+{
+"id": "CHS 261",
+"title": "Race, Racism and the Sciences",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "CHS 270SOC/F",
+"title": "Fieldwork in Barrio Studies",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 306",
+"title": "The Chicana/o in Films",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 310",
+"title": "Regional Music of Mexico",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 331",
+"title": "Chicana/o Decolonizing Research Methods",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 333",
+"title": "Language and Society: Chicanas/os and Other Language Minority Children",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "CHS 345",
+"title": "History of the Mexican Peoples",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 346",
+"title": "History of the Chicana/Mexicana",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 347",
+"title": "Indigenous Intellectual History",
+"units": 3,
+"areas": [
+"D1",
+"E"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 350",
+"title": "Religions and Spiritualities in Chicana/o Communities",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 351",
+"title": "Survey of Mexican Philosophical Thought",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 360",
+"title": "Political Organizations and Social Movements of the Barrio",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "CHS 361",
+"title": "Urbanization and the Chicana/o",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "CHS 362",
+"title": "Contemporary Indigenous Migrations and Diasporas",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 364",
+"title": "World Migration and the Chicana/o",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 365",
+"title": "Third World Women and the Chicana",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 366",
+"title": "Women in Latin America",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "CHS 380",
+"title": "Chicana/o Literature",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 381",
+"title": "Contemporary Chicana Literature",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 382",
+"title": "Literary Constructions of Chicanx Identity",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 390",
+"title": "Alternative Chicano Press",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 401",
+"title": "Pre-Cuauhtemoc Meso-American Civilizations",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 405",
+"title": "Chicanas/os and the Media",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 417",
+"title": "Equity and Diversity in Schools",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 430",
+"title": "The Chicana/o Child",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 431",
+"title": "The Chicana/o Adolescent",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 432",
+"title": "Counseling the Chicana/o Child",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 434",
+"title": "Current Educational Theories of Chicana/os in the Schools",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 445",
+"title": "History of the Chicano",
+"units": 3,
+"areas": [
+"D3"
+],
+"tags": []
+},
+{
+"id": "CHS 448",
+"title": "Chicana/o Public History",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 453",
+"title": "Theory and the Chicana/o Experience",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 460",
+"title": "Politics of the Chicana/o",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 467",
+"title": "Environmental Justice and Chicana/o Communities",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 473",
+"title": "The Chicana/o and Social Institutions",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 480/F",
+"title": "Chicana/o-Latina/o Children’s Literature in Communities",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CHS 486A",
+"title": "Nahuatl I",
+"units": 3,
+"areas": [],
+"tags": [
+"ES"
+]
+},
+{
+"id": "CJS 101",
+"title": "Introduction to Criminology and Justice Studies",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "CJS 338",
+"title": "Race, Ethnicity, and Justice",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "CJS 340",
+"title": "Ethics in Criminal Justice",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "CLAS 101L",
+"title": "Elementary Latin I",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "CLAS 315",
+"title": "Greek and Roman Mythology",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "CM 336/L",
+"title": "Fundamentals of Green Buildings and Lab",
+"units": 3,
+"areas": [
+"B5",
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "COMP 100",
+"title": "Computers: Their Impact and Use",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "COMP 102/L",
+"title": "Programming for Data Applications and Lab",
+"units": 3,
+"areas": [
+"B4"
+],
+"tags": []
+},
+{
+"id": "COMP 300",
+"title": "Computer Fluency",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "COMS 104",
+"title": "Literature in Performance",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "COMS 150",
+"title": "Introduction to Communication Studies",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "COMS 151",
+"title": "Fundamentals of Public Speaking",
+"units": 3,
+"areas": [
+"A1"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "COMS 225",
+"title": "Argumentation",
+"units": 3,
+"areas": [
+"A3"
+],
+"tags": []
+},
+{
+"id": "COMS 251",
+"title": "Introduction to Interpersonal Communication",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "COMS 305",
+"title": "Poetry in Performance",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "COMS 312",
+"title": "Health Communication",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "COMS 323",
+"title": "Group Communication",
+"units": 3,
+"areas": [
+"D1",
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "COMS 356",
+"title": "Intercultural Communication",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "COMS 360",
+"title": "Communication, Gender, and Culture",
+"units": 3,
+"areas": [
+"E",
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "CTVA 100",
+"title": "Introduction to Mass Communication Arts",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "CTVA 210",
+"title": "Television-Film Aesthetics",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "CTVA 215",
+"title": "Cult Film and Television",
+"units": 3,
+"areas": [
+"C1",
+"C2"
+],
+"tags": []
+},
+{
+"id": "CTVA 309",
+"title": "Film as Literature",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "CTVA 323",
+"title": "Screen Storytelling",
+"units": 3,
+"areas": [
+"C1",
+"E"
+],
+"tags": []
+},
+{
+"id": "DANC 139A",
+"title": "Ballet I",
+"units": 1,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "DANC 142B",
+"title": "Latin Dance II",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "DANC 144A",
+"title": "Modern Dance I",
+"units": 1,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "DANC 147",
+"title": "Pilates",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "DANC 148",
+"title": "Dance Conditioning and Somatic Practices",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "DANC 236/L",
+"title": "Introduction to Choreography and Lab",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "DANC 380/L",
+"title": "Perspectives of Dance and Lab",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "DANC 384",
+"title": "Historical and Cultural Aspects of Dance",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "DH 320",
+"title": "Perspectives on Digital Humanities",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "ECON 101",
+"title": "Economics for Everyday Life",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ECON 160",
+"title": "Principles of Microeconomics",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ECON 161",
+"title": "Principles of Macroeconomics",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ECON 175",
+"title": "Introduction to U.S. Economic History",
+"units": 3,
+"areas": [
+"C3"
+],
+"tags": []
+},
+{
+"id": "ECON 310",
+"title": "Price Theory and Applications",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ECON 311",
+"title": "Money, Banking and the Federal Reserve",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ECON 360",
+"title": "Environmental Economics",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "ENGL 113B",
+"title": "Approaches to University Writing B",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "ENGL 114B",
+"title": "Approaches to University Writing B",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "ENGL 115",
+"title": "Approaches to University Writing",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "ENGL 208",
+"title": "Creative Writing",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "ENGL 215",
+"title": "Critical Thinking About Research Writing",
+"units": 3,
+"areas": [
+"A3"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "ENGL 255",
+"title": "Introduction to Literature",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "ENGL 258",
+"title": "British Literature from the Middle Ages to the Early Age of Empire",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "ENGL 259",
+"title": "British Literature from the Age of Empire to the Present",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "ENGL 275",
+"title": "Survey of U.S. Literature",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "ENGL 300",
+"title": "Contemporary Literature",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "ENGL 306",
+"title": "Report Writing",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "ENGL 311",
+"title": "African American Literature",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "ENGL 313",
+"title": "Studies in Popular Culture",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "ENGL 315",
+"title": "Digital Writing",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "ENGL 316",
+"title": "Shakespeare",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "ENGL 318",
+"title": "American Indian Literature",
+"units": 3,
+"areas": [
+"C2",
+"F"
+],
+"tags": []
+},
+{
+"id": "ENGL 322",
+"title": "Disability in Literature and Culture",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "ENGL 333",
+"title": "Comics and Graphic Novels",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "ENGL 364",
+"title": "The Short Story",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "ENGL 371",
+"title": "Issues in Jewish-American Writing",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "ENT 101",
+"title": "Exploring Entrepreneurship",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "EOH 101",
+"title": "Introduction to Environmental Health",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "EOH 353",
+"title": "Global Perspectives of Environmental Health",
+"units": 3,
+"areas": [
+"B5",
+"E"
+],
+"tags": []
+},
+{
+"id": "FCS 111",
+"title": "Interior Design Matters",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "FCS 120",
+"title": "Adulting: Managing Your Resources",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "FCS 141",
+"title": "Love and Sex",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "FCS 171",
+"title": "Creative Expression in Fashion",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "FCS 207",
+"title": "Nutrition for Life",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "FCS 253",
+"title": "Introduction to Fashion",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "FCS 256",
+"title": "Global Fashion Production",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "FCS 260",
+"title": "Textiles: Daily Use",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "FCS 315",
+"title": "Housing: Is Owning a Home Still the American Dream?",
+"units": 3,
+"areas": [
+"B5",
+"E"
+],
+"tags": []
+},
+{
+"id": "FCS 318",
+"title": "Environmental Psychology for Interior Design",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "FCS 323",
+"title": "Family and Individual Money Management",
+"units": 3,
+"areas": [
+"B5",
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "FCS 324",
+"title": "Consumer Rights, Issues, and Problems",
+"units": 3,
+"areas": [
+"B5",
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "FCS 330",
+"title": "Child Growth and Development I",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "FCS 340",
+"title": "Marriage and Family Relations",
+"units": 3,
+"areas": [
+"D1",
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "FCS 357",
+"title": "Apparel and Human Behavior",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "FIN 102",
+"title": "Financial Literacy",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "FIN 302",
+"title": "Personal Finance",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "FLIT 150",
+"title": "Gateways to Western Civilization: Greece and Rome",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "FLIT 151",
+"title": "Introduction to Modern Chinese Culture and Literature",
+"units": 3,
+"areas": [
+"C1",
+"C2"
+],
+"tags": []
+},
+{
+"id": "FLIT 234",
+"title": "Virtual Study Abroad",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "FLIT 250",
+"title": "Traditional Culture of Japan",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "FLIT 325",
+"title": "Social Issues in Modern China",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "FLIT 331",
+"title": "Literary Masterpieces of Italian Humanism and Renaissance Literature",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "FLIT 370",
+"title": "Modern Japanese Culture",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "FLIT 371",
+"title": "Modern Italian Culture",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "FLIT 380",
+"title": "Cultural Development of Modern Russia and Eastern Europe",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "FLIT 381",
+"title": "Aspects of the Italian-American Experience in Cinema, Literature, Philosophy and Music",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "FREN 101",
+"title": "Elementary French I",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "FREN 102",
+"title": "Elementary French II",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "GEH 111HON",
+"title": "Places and Spaces",
+"units": 3,
+"areas": [
+"A3"
+],
+"tags": []
+},
+{
+"id": "GEH 333HON",
+"title": "Interdisciplinary Inquiries: Ways of Knowing",
+"units": 3,
+"areas": [
+"B5",
+"D1"
+],
+"tags": []
+},
+{
+"id": "GEOG 101",
+"title": "The Physical Environment",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "GEOG 101A",
+"title": "The Physical Environment",
+"units": 2,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "GEOG 101AL",
+"title": "The Physical Environment Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "GEOG 103",
+"title": "Weather",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "GEOG 103A",
+"title": "Weather",
+"units": 2,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "GEOG 103AL",
+"title": "Weather Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "GEOG 107",
+"title": "People, Places, and Landscapes",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "GEOG 112",
+"title": "Climate Change",
+"units": 2,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "GEOG 112L",
+"title": "Climate Change Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "GEOG 150",
+"title": "World Geography: People, Places, and Globalization",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "GEOG 170",
+"title": "Water Resources of California",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "GEOG 206/L",
+"title": "Introduction to Geographical Information Science and Lab",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "GEOG 301",
+"title": "Cultural Geography",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "GEOG 311",
+"title": "The Atmosphere",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": []
+},
+{
+"id": "GEOG 316",
+"title": "Environmental Geography",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": []
+},
+{
+"id": "GEOG 318",
+"title": "Europe",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "GEOG 321",
+"title": "United States",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "GEOG 322",
+"title": "Latin America",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "GEOG 324",
+"title": "China",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "GEOG 326",
+"title": "Africa",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "GEOG 330",
+"title": "California",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "GEOG 334",
+"title": "Geography of Oceania",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "GEOG 351",
+"title": "Cities, Space, and Power",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "GEOG 365",
+"title": "Geomorphology",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "GEOG 366",
+"title": "Geography of Environmental Hazards",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": []
+},
+{
+"id": "GEOG 370",
+"title": "Water, Society, and the Environment",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "GEOL 101",
+"title": "Geology of Planet Earth",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "GEOL 102",
+"title": "Geology of Planet Earth Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "GEOL 104",
+"title": "Living with Earthquakes in California",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "GEOL 107",
+"title": "Geology Goes Hollywood",
+"units": 2,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "GEOL 107L",
+"title": "Geology Goes Hollywood Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "GEOL 110",
+"title": "The Fossil Record of Ancient Life on Earth",
+"units": 3,
+"areas": [
+"B1",
+"B2"
+],
+"tags": []
+},
+{
+"id": "GEOL 112",
+"title": "Earth and Life Through Time Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "GEOL 113",
+"title": "Earth and Life Through Time",
+"units": 2,
+"areas": [
+"B1",
+"B2"
+],
+"tags": []
+},
+{
+"id": "GEOL 117",
+"title": "Geological Disasters",
+"units": 2,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "GEOL 117L",
+"title": "Geological Disasters Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "GEOL 122",
+"title": "The World Ocean",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "GEOL 123",
+"title": "World Ocean Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "GEOL 125",
+"title": "Introduction to Environmental Science",
+"units": 3,
+"areas": [
+"B1",
+"B2"
+],
+"tags": []
+},
+{
+"id": "GEOL 300",
+"title": "Environmental Geology",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": []
+},
+{
+"id": "GEOL 324",
+"title": "The World of the Dinosaurs",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": []
+},
+{
+"id": "GEOL 327",
+"title": "Geoforensics",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "GEOL 344",
+"title": "California Geology",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "GWS 100",
+"title": "Introduction to Gender and Women’s Studies",
+"units": 3,
+"areas": [
+"C2",
+"F"
+],
+"tags": []
+},
+{
+"id": "GWS 110",
+"title": "Women, Work, and Family",
+"units": 3,
+"areas": [
+"D1",
+"F"
+],
+"tags": []
+},
+{
+"id": "GWS 205/CS",
+"title": "Gender and Women’s Studies Community Service and Seminar",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "GWS 220",
+"title": "Men, Masculinity and Patriarchy",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "GWS 222",
+"title": "Gender, Sexuality, and American Indian Communities",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "GWS 230",
+"title": "Women and Entertainment",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "GWS 300",
+"title": "Women as Agents of Change",
+"units": 3,
+"areas": [
+"D1",
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "GWS 320",
+"title": "Women and Urban Life/Urban Space",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "GWS 340",
+"title": "Women, Gender and Global Development",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "GWS 351",
+"title": "Gender, Race, Class and Sexuality",
+"units": 3,
+"areas": [
+"C2",
+"D1",
+"F"
+],
+"tags": []
+},
+{
+"id": "GWS 370",
+"title": "Women and Violence",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "HEBR 101",
+"title": "Elementary Hebrew I",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "HEBR 102",
+"title": "Elementary Hebrew II",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "HIST 110",
+"title": "World History to 1500",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "HIST 111",
+"title": "World History Since 1500",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "HIST 150",
+"title": "Western Civilization to 1500",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "HIST 151",
+"title": "Western Civilization Since 1500",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "HIST 161",
+"title": "The History of Latin America from Pre-Columbian Times to Today",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "HIST 185",
+"title": "Middle East from 600CE to the Present",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "HIST 192",
+"title": "History of Modern East Asia",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "HIST 202",
+"title": "Critical Thinking in California History",
+"units": 3,
+"areas": [
+"A3"
+],
+"tags": []
+},
+{
+"id": "HIST 210",
+"title": "A History of the Jewish People",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "HIST 270",
+"title": "The United States to 1865",
+"units": 3,
+"areas": [
+"C3"
+],
+"tags": []
+},
+{
+"id": "HIST 271",
+"title": "The United States Since 1865",
+"units": 3,
+"areas": [
+"C3"
+],
+"tags": []
+},
+{
+"id": "HIST 303",
+"title": "Themes in Western Civilization Before 1500",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "HIST 304",
+"title": "Themes in Western Civilization After 1500",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "HIST 341",
+"title": "Modern Europe Since the French Revolution",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "HIST 342",
+"title": "The World Since 1945",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "HIST 349A",
+"title": "American Women I",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "HIST 349B",
+"title": "Women in American History Since 1848",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "HIST 350",
+"title": "History of Women",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "HIST 366",
+"title": "Popular Culture in Latin America",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "HIST 369",
+"title": "Native Peoples and Cultures",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "HIST 370",
+"title": "Questions in American History to the Civil War",
+"units": 3,
+"areas": [
+"C3"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "HIST 371",
+"title": "Questions in American History Since the Civil War",
+"units": 3,
+"areas": [
+"C3"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "HIST 380",
+"title": "Los Angeles: Past, Present, Future",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "HIST 389",
+"title": "Disability in American History and Law",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "HSCI 131",
+"title": "Health and Society",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "HSCI 132",
+"title": "History of Preventive Medicine and Public Health",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "HSCI 170",
+"title": "Emergency Health Procedures",
+"units": 2,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "HSCI 231",
+"title": "Women and Health",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "HSCI 336",
+"title": "Health Aspects of Drug Use",
+"units": 3,
+"areas": [
+"B5",
+"E"
+],
+"tags": []
+},
+{
+"id": "HSCI 337",
+"title": "Nutrition and Health",
+"units": 3,
+"areas": [
+"B5",
+"E"
+],
+"tags": []
+},
+{
+"id": "HSCI 345",
+"title": "Public Health Issues",
+"units": 3,
+"areas": [
+"B5",
+"D1"
+],
+"tags": []
+},
+{
+"id": "HSCI 369",
+"title": "Public Health Strategies in HIV and STI Prevention",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "HUM 101",
+"title": "Forms and Ideas in Humanities",
+"units": 3,
+"areas": [
+"C1",
+"C2"
+],
+"tags": []
+},
+{
+"id": "HUM 105",
+"title": "Cultural Eras in Humanities I",
+"units": 3,
+"areas": [
+"C1",
+"C2"
+],
+"tags": []
+},
+{
+"id": "HUM 106",
+"title": "Cultural Eras in Humanities II",
+"units": 3,
+"areas": [
+"C1",
+"C2"
+],
+"tags": []
+},
+{
+"id": "IS 212",
+"title": "Information Systems for Business Users",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "ITAL 101",
+"title": "Elementary Italian I",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ITAL 102",
+"title": "Elementary Italian II",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "ITAL 201",
+"title": "Intermediate Italian I",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "JAPN 101",
+"title": "Elementary Japanese I",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "JAPN 102",
+"title": "Elementary Japanese II",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "JAPN 201",
+"title": "Intermediate Japanese I",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "JAPN 202",
+"title": "Intermediate Japanese II",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "JAPN 204",
+"title": "Kanji II",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "JOUR 100",
+"title": "Mass Communication",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "JOUR 365",
+"title": "News Literacy",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "JOUR 371",
+"title": "Gender and Media",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "JOUR 372",
+"title": "Diversity and the Media",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "JOUR 390",
+"title": "Freedom of the Press",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "JOUR 391",
+"title": "Free Press in the Digital Era",
+"units": 3,
+"areas": [
+"C3"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "JS 100",
+"title": "Jewish Religion and Culture",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "JS 210",
+"title": "History of the Jewish People",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "JS 220",
+"title": "Critical Thinking About Jews on Film",
+"units": 3,
+"areas": [
+"A3"
+],
+"tags": []
+},
+{
+"id": "JS 255",
+"title": "Great Books of Jewish Culture",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "JS 300",
+"title": "Ancient and Medieval Jewish Arts and Literature",
+"units": 3,
+"areas": [
+"C1",
+"C2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "JS 306",
+"title": "Sociology of Jewish Families and Communities",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "JS 318",
+"title": "Applied Jewish Ethics",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "JS 330",
+"title": "Women in the Jewish Experience",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "JS 333",
+"title": "The Jewish Graphic Novel",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "JS 335",
+"title": "Jewish Identity in the U.S.",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "JS 378",
+"title": "American Jewish Experience",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "JS 390CS",
+"title": "Nonprofit Internship in the Jewish Community",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 115A",
+"title": "Adapted and Therapeutic Exercise",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 117",
+"title": "Adapted Aquatic Exercise",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 118",
+"title": "Adapted Self-Defense",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 123A",
+"title": "Archery",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 124A",
+"title": "Basketball I",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 125A",
+"title": "Fitness for Life",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 126A",
+"title": "Strength Training",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 128",
+"title": "Fitness Walking",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 129A",
+"title": "Running Conditioning I",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 130A",
+"title": "Karate I",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 131A",
+"title": "Taekwondo",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 132A",
+"title": "Aikido",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 133A",
+"title": "Tai Chi Ch’uan",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 135A",
+"title": "Aerobic Dance I",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 139A",
+"title": "Ballet I",
+"units": 1,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "KIN 142B",
+"title": "Latin Dance II",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 144A",
+"title": "Modern Dance I",
+"units": 1,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "KIN 147",
+"title": "Pilates",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 148",
+"title": "Dance Conditioning and Somatic Practices",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 149",
+"title": "Yoga",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 152A",
+"title": "Soccer I",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 153",
+"title": "Sexual Assault Defense for Women",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 172",
+"title": "Ultimate Frisbee",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 177A",
+"title": "Swimming for Non-swimmers",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 178A",
+"title": "Swimming I",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 179A",
+"title": "Swimming Conditioning",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 185A",
+"title": "Tennis I",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 195A",
+"title": "Volleyball I",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "KIN 236/L",
+"title": "Introduction to Choreography and Lab",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "KIN 309",
+"title": "Science and Technology in Sports",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": []
+},
+{
+"id": "KIN 380/L",
+"title": "Perspectives of Dance and Lab",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "KIN 384",
+"title": "Historical and Cultural Aspects of Dance",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "KIN 385",
+"title": "Women in Sport",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "KOR 101",
+"title": "Elementary Korean I",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "KOR 102",
+"title": "Elementary Korean II",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "LING 113B",
+"title": "Approaches to University Writing B",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "LING 200",
+"title": "(How) Language Matters",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "LING 230",
+"title": "Forbidden Language: Swearing and Taboo Language",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "LING 240",
+"title": "Language and Music",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "LING 250",
+"title": "Language(s) in California",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "LING 303",
+"title": "Human Language: Defining Our Biological Identity",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": []
+},
+{
+"id": "LING 309",
+"title": "Language and Social Interaction",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "LING 310",
+"title": "Forensic Linguistics: Language and the Law",
+"units": 3,
+"areas": [
+"B5",
+"E"
+],
+"tags": []
+},
+{
+"id": "LING 325",
+"title": "Language, Gender, and Identity",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "MATH 102",
+"title": "Pre-Calculus I",
+"units": 3,
+"areas": [
+"B4"
+],
+"tags": []
+},
+{
+"id": "MATH 103",
+"title": "Mathematical Methods for Business",
+"units": 3,
+"areas": [
+"B4"
+],
+"tags": []
+},
+{
+"id": "MATH 105",
+"title": "Pre-Calculus II",
+"units": 5,
+"areas": [
+"B4"
+],
+"tags": []
+},
+{
+"id": "MATH 106",
+"title": "Mathematical Foundations for Non-Calculus Physics",
+"units": 5,
+"areas": [
+"B4"
+],
+"tags": []
+},
+{
+"id": "MATH 131",
+"title": "Mathematical Ideas",
+"units": 3,
+"areas": [
+"B4"
+],
+"tags": []
+},
+{
+"id": "MATH 140",
+"title": "Introductory Statistics",
+"units": 4,
+"areas": [
+"B4"
+],
+"tags": []
+},
+{
+"id": "MATH 140BUS",
+"title": "Introductory Statistics for Business",
+"units": 4,
+"areas": [
+"B4"
+],
+"tags": []
+},
+{
+"id": "MATH 140SCI",
+"title": "Introductory Statistics for STEM",
+"units": 4,
+"areas": [
+"B4"
+],
+"tags": []
+},
+{
+"id": "MATH 141",
+"title": "Essentials of Statistics",
+"units": 3,
+"areas": [
+"B4"
+],
+"tags": []
+},
+{
+"id": "MATH 150A",
+"title": "Calculus I",
+"units": 5,
+"areas": [
+"B4"
+],
+"tags": []
+},
+{
+"id": "MATH 255A",
+"title": "Calculus for the Life Sciences I",
+"units": 3,
+"areas": [
+"B4"
+],
+"tags": []
+},
+{
+"id": "MATH 331",
+"title": "Mathematical Explorations",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": []
+},
+{
+"id": "ME 100",
+"title": "Introduction to Computer-Aided Design and Fabrication",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "MKT 350",
+"title": "Consumer Information in the Digital Age",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "MSE 302",
+"title": "Women in Mathematics, Science and Engineering",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "MSE 303",
+"title": "Innovation, Invention and Technology",
+"units": 3,
+"areas": [
+"B5",
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "MUS 105",
+"title": "Understanding Music",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "MUS 106HH",
+"title": "Hip Hop Music",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "MUS 107",
+"title": "Music Today",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "MUS 108",
+"title": "Music in Film",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "MUS 139A",
+"title": "Beginning Guitar",
+"units": 1,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "MUS 306",
+"title": "Introduction to Jazz",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "MUS 309",
+"title": "Traditional Music of the U.S.",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "MUS 310",
+"title": "Understanding World Cultures Through Music",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "PERS 101",
+"title": "Elementary Persian I",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "PERS 102",
+"title": "Elementary Persian II",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "PHIL 100",
+"title": "Introduction to Critical Reasoning",
+"units": 4,
+"areas": [
+"A3"
+],
+"tags": []
+},
+{
+"id": "PHIL 135",
+"title": "Reasoning with Numbers",
+"units": 3,
+"areas": [
+"B4"
+],
+"tags": []
+},
+{
+"id": "PHIL 150",
+"title": "Introduction to Philosophy",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "PHIL 165",
+"title": "Ethics for the 21st Century",
+"units": 3,
+"areas": [
+"C2",
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "PHIL 170",
+"title": "Philosophy and Popular Culture",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "PHIL 180",
+"title": "Human Nature and the Meaning of Life",
+"units": 3,
+"areas": [
+"C2",
+"E"
+],
+"tags": []
+},
+{
+"id": "PHIL 200",
+"title": "Critical Reasoning",
+"units": 3,
+"areas": [
+"A3"
+],
+"tags": []
+},
+{
+"id": "PHIL 201",
+"title": "Ancient Western Philosophy",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "PHIL 202",
+"title": "Modern Philosophy",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "PHIL 230",
+"title": "Introduction to Formal Logic",
+"units": 3,
+"areas": [
+"A3"
+],
+"tags": []
+},
+{
+"id": "PHIL 240",
+"title": "Environmental Ethics",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "PHIL 250",
+"title": "Philosophy of Technology",
+"units": 3,
+"areas": [
+"C2",
+"E"
+],
+"tags": []
+},
+{
+"id": "PHIL 260",
+"title": "Sexual Ethics",
+"units": 3,
+"areas": [
+"C2",
+"E"
+],
+"tags": []
+},
+{
+"id": "PHIL 265",
+"title": "Medical Ethics",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "PHIL 280",
+"title": "Philosophy of Sport and Games",
+"units": 3,
+"areas": [
+"C2",
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "PHIL 305",
+"title": "Business Ethics and Public Policy",
+"units": 3,
+"areas": [
+"D1",
+"E"
+],
+"tags": []
+},
+{
+"id": "PHIL 314",
+"title": "Philosophy of Film and Literature",
+"units": 3,
+"areas": [
+"C1",
+"C2"
+],
+"tags": []
+},
+{
+"id": "PHIL 317",
+"title": "History of American Philosophy",
+"units": 3,
+"areas": [
+"C3"
+],
+"tags": []
+},
+{
+"id": "PHIL 325",
+"title": "Philosophy of Biology",
+"units": 3,
+"areas": [
+"B5",
+"C2"
+],
+"tags": []
+},
+{
+"id": "PHIL 330",
+"title": "Philosophy of Science",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "PHIL 333",
+"title": "American Indian Philosophy",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "PHIL 337",
+"title": "Philosophy of Religion",
+"units": 3,
+"areas": [
+"C2",
+"E"
+],
+"tags": []
+},
+{
+"id": "PHIL 343",
+"title": "Indian Philosophy",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "PHIL 344",
+"title": "Chinese Philosophy",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "PHIL 348",
+"title": "Feminist Philosophy",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "PHIL 349",
+"title": "Contemporary Social and Political Issues",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "PHIL 353",
+"title": "Existentialism",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "PHIL 354",
+"title": "Kierkegaard and Nietzsche",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "PHIL 391",
+"title": "Philosophy of Law",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "PHYS 100A",
+"title": "General Physics I",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "PHYS 100AL",
+"title": "General Physics I Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "PHYS 100B",
+"title": "General Physics II",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "PHYS 100BL",
+"title": "General Physics II Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "PHYS 111",
+"title": "How the World Works: Physics for Everyone",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "PHYS 220A",
+"title": "Mechanics",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "PHYS 220AL",
+"title": "Mechanics Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "PHYS 220B",
+"title": "Electricity and Magnetism",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "PHYS 220BL",
+"title": "Electricity and Magnetism Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "PHYS 305",
+"title": "Physics of Music",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "PHYS 331",
+"title": "Physics of Sports",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": []
+},
+{
+"id": "POLS 155",
+"title": "American Political Institutions",
+"units": 3,
+"areas": [
+"D3"
+],
+"tags": []
+},
+{
+"id": "POLS 156",
+"title": "Introduction to Comparative Politics",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "POLS 197",
+"title": "Racial and Ethnic Politics",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "POLS 225",
+"title": "Elements of International Relations",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "POLS 310",
+"title": "Problems of Political Economy",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "POLS 321",
+"title": "Comparative Political Ideologies",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "POLS 332",
+"title": "Politics of Latin America",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "POLS 350",
+"title": "Great Questions in Politics",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "POLS 355",
+"title": "American National, State and Local Governments",
+"units": 3,
+"areas": [
+"D3"
+],
+"tags": []
+},
+{
+"id": "POLS 380",
+"title": "Los Angeles: Past, Present, Future",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "POLS 403",
+"title": "State and Local Government",
+"units": 3,
+"areas": [
+"D4"
+],
+"tags": []
+},
+{
+"id": "POLS 490CA",
+"title": "Supervised Individual Project—California Government",
+"units": 1,
+"areas": [
+"D4"
+],
+"tags": []
+},
+{
+"id": "PSY 150",
+"title": "Introduction to Psychology",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "PSY 312",
+"title": "Psychological Aspects of Parenthood",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "PSY 352",
+"title": "Motivation",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "PSY 365",
+"title": "Introduction to Gerontology",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "QS 101",
+"title": "Introduction to Queer Studies",
+"units": 3,
+"areas": [
+"C2",
+"F"
+],
+"tags": []
+},
+{
+"id": "QS 113B",
+"title": "Approaches to University Writing B",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "QS 114B",
+"title": "Approaches to University Writing B",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "QS 115",
+"title": "Approaches to University Writing",
+"units": 3,
+"areas": [
+"A2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "QS 151",
+"title": "Fundamentals of QS Public Speaking",
+"units": 3,
+"areas": [
+"A1"
+],
+"tags": []
+},
+{
+"id": "QS 201",
+"title": "Race and Ethnicity in Queer Studies",
+"units": 3,
+"areas": [
+"A3"
+],
+"tags": []
+},
+{
+"id": "QS 208",
+"title": "Issues in Queer Health",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "QS 301",
+"title": "Perspectives in Queer Studies",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "QS 302",
+"title": "L.A. in Transit: Communities, Organizations and Politics",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "QS 303",
+"title": "Transgender Studies",
+"units": 3,
+"areas": [
+"C2",
+"F"
+],
+"tags": []
+},
+{
+"id": "QS 304",
+"title": "Queering the Screen, Queering the Spectator",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "QS 369",
+"title": "The Nature of Queer",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": []
+},
+{
+"id": "RS 100",
+"title": "Introduction to Religious Studies",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "RS 101",
+"title": "The Bible",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "RS 150",
+"title": "World Religions",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "RS 204",
+"title": "Religion, Logic and the Media",
+"units": 3,
+"areas": [
+"A3"
+],
+"tags": []
+},
+{
+"id": "RS 240",
+"title": "Approaches to the History of Religions",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "RS 255",
+"title": "American Political Institutions and Religion",
+"units": 3,
+"areas": [
+"D3"
+],
+"tags": []
+},
+{
+"id": "RS 256",
+"title": "American Religious History and Ideals",
+"units": 3,
+"areas": [
+"C3"
+],
+"tags": []
+},
+{
+"id": "RS 304",
+"title": "Women and Religion",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "RS 306",
+"title": "American Religious Diversity",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "RS 307",
+"title": "Religion in America",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "RS 310",
+"title": "Religion and Literature",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "RS 356",
+"title": "Contemporary Religious Thought",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "RS 357",
+"title": "Atheism",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "RS 361",
+"title": "Contemporary Ethical Issues",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "RS 362",
+"title": "Race, Power, Religion",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "RS 365",
+"title": "Islam",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "RS 366",
+"title": "Science and Religion",
+"units": 3,
+"areas": [
+"B5"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "RS 370",
+"title": "Religion and Ecology",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "RS 378",
+"title": "American Jewish Experience",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "RS 380",
+"title": "Asian Religions: Communal Traditions and Transitions",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "RS 385",
+"title": "Hinduism",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "RS 390",
+"title": "Buddhism",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "RTM 251",
+"title": "Recreation and the Natural Environment",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "RTM 278",
+"title": "Exploring the World of Tourism, Hospitality, Recreation, and Parks",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "RTM 301",
+"title": "Travel and Tourism",
+"units": 3,
+"areas": [
+"D1",
+"E"
+],
+"tags": []
+},
+{
+"id": "RTM 310/L",
+"title": "Adventure Recreation and Human Relations and Lab",
+"units": 3,
+"areas": [
+"E",
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "RTM 330",
+"title": "Women, Leisure and Ethnicity in the United States",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "RTM 352",
+"title": "Play and Human Potential",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "RTM 353/L",
+"title": "Literature of the Wilderness Experience and Lab",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "RUSS 101",
+"title": "Elementary Russian I",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "RUSS 102",
+"title": "Elementary Russian II",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "SCI 100",
+"title": "Science for Life",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "SCI 111",
+"title": "Understanding Climate Change",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "SCI 111L",
+"title": "Understanding Climate Change Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "SOC 150",
+"title": "Introductory Sociology",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "SOC 200",
+"title": "Social Crises of Today",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "SOC 305",
+"title": "Culture and Personality",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "SOC 306",
+"title": "Sociology of Jewish Families and Communities",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "SOC 307",
+"title": "Ethnic Diversity in America",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "SOC 324",
+"title": "Sociology of Sex and Gender",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "SOC 335",
+"title": "Jewish Identity in the U.S.",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "SPAN 101",
+"title": "Elementary Spanish I",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "SPAN 102",
+"title": "Elementary Spanish II",
+"units": 4,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "SPAN 103",
+"title": "Elementary Written Spanish I",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "SPAN 220A",
+"title": "Intermediate Spanish I",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "SPAN 220B",
+"title": "Intermediate Spanish II",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "SPED 200SL",
+"title": "Introduction to Disability Studies",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "SUST 111",
+"title": "Understanding Climate Change",
+"units": 3,
+"areas": [
+"B1"
+],
+"tags": []
+},
+{
+"id": "SUST 111L",
+"title": "Understanding Climate Change Lab",
+"units": 1,
+"areas": [
+"B3"
+],
+"tags": []
+},
+{
+"id": "SUST 240",
+"title": "Environmental Ethics",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": []
+},
+{
+"id": "SUST 300",
+"title": "Interdisciplinary Perspectives on Sustainability",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "SUST 310",
+"title": "Best Practices in Sustainability",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "TH 110",
+"title": "Introduction to Theatre: Text/Drama/Performance",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "TH 111",
+"title": "Actors and Acting",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "TH 243",
+"title": "Voice and Breath for Professional and Personal Life",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": []
+},
+{
+"id": "TH 310",
+"title": "Theatre in Performance",
+"units": 3,
+"areas": [
+"C1"
+],
+"tags": []
+},
+{
+"id": "TH 325",
+"title": "World Drama and Performance",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "TH 333",
+"title": "The American Musical",
+"units": 3,
+"areas": [
+"C2"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "UNIV 100",
+"title": "Freshman Seminar",
+"units": 3,
+"areas": [
+"E"
+],
+"tags": [
+"IC"
+]
+},
+{
+"id": "URBS 150",
+"title": "Discover the City",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "URBS 310",
+"title": "Growth and Sustainable Development of Cities",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+},
+{
+"id": "URBS 350",
+"title": "Cities of the Developing World",
+"units": 3,
+"areas": [
+"F"
+],
+"tags": []
+},
+{
+"id": "URBS 380",
+"title": "Los Angeles: Past, Present, Future",
+"units": 3,
+"areas": [
+"D1"
+],
+"tags": []
+}
+]

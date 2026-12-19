@@ -1,0 +1,30 @@
+{
+  "name": "Plan G",
+  "currentCatalog": "2026-2027",
+  "prereqAreas": {"1A": "A2", "1B": "A3", "1C": "A1"},
+  "courseAreas": {"COMP 310": ["B5"], "COMP 110/L": ["E"], "COMP 111B/L": ["E"], "PHIL 230": ["A3"], "MATH 150A": ["B4"]},
+  "areas": [
+    {"id": "A1", "name": "Oral Communication", "need": 3, "basic": true},
+    {"id": "A2", "name": "Written Communication", "need": 3, "basic": true},
+    {"id": "A3", "name": "Critical Thinking", "need": 3, "basic": true},
+    {"id": "B1", "name": "Physical Science", "need": 3, "enough": 2},
+    {"id": "B2", "name": "Life Science", "need": 3, "enough": 2},
+    {"id": "B3", "name": "Science Lab", "need": 1, "overlay": true},
+    {"id": "B4", "name": "Mathematics and Quantitative Reasoning", "need": 3, "basic": true},
+    {"id": "B5", "name": "Upper division Scientific Inquiry", "need": 3, "upper": true},
+    {"id": "C1", "name": "Arts", "need": 3},
+    {"id": "C2", "name": "Humanities", "need": 3},
+    {"id": "C3", "name": "U.S. History", "need": 3},
+    {"id": "D1", "name": "Social Sciences", "need": 6},
+    {"id": "D3", "name": "U.S. and California Government (D3/D4)", "need": 3},
+    {"id": "E", "name": "Lifelong Learning", "need": 3},
+    {"id": "F", "name": "Comparative Cultural Studies", "need": 6, "transferNeed": 3}
+  ],
+  "upperDivision": {"name": "Upper division GE from Sections C, D, F", "units": 6, "planOrder": ["F", "D1", "C2", "C1"],
+    "groups": [{"areas": ["C1", "C2", "C3"], "max": 3}, {"areas": ["D1", "D3"], "max": 3}, {"areas": ["F"], "max": 6}]},
+  "checks": [
+    {"name": "Sections B1 to B3 total 6 units", "sum": ["B1", "B2", "B3"], "units": 6},
+    {"tag": "IC", "name": "Information Competence: Basic Skills", "scope": "basic", "advice": "Choose an Information Competence (IC) course for one Basic Skills area."},
+    {"tag": "IC", "name": "Information Competence: other subject", "scope": "other", "advice": "Choose an Information Competence (IC) course for one GE section outside Basic Skills."}
+  ]
+}

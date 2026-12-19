@@ -1,0 +1,650 @@
+[
+{
+"id": "BIOL 106",
+"title": "Biological Principles I",
+"units": 3,
+"description": "Corequisite: BIOL 106L . Primarily for Biology majors. Half of a two-semester sequence that includes BIOL 107 and BIOL 107L . Selected topics illustrating major concepts in biology, including the scientific process, heredity, evolution, taxonomy and systematics, ecology and animal behavior. Observations, experiments and demonstrations. Emphasis on unifying biological concepts and methods in science. Lecture 3 hours. (Available for General Education, B2 Life Science. Students may satisfy the B3 Science Laboratory Activity requirement by completing BIOL 106L .)"
+},
+{
+"id": "BIOL 106L",
+"title": "Biological Principles I Lab",
+"units": 1,
+"description": "Corequisite: BIOL 106 . Primarily for Biology majors. Half of a two-semester sequence that includes BIOL 107 and BIOL 107L . Selected topics illustrating major concepts in biology, including the scientific process, heredity, evolution, taxonomy and systematics, ecology and animal behavior. Observations, experiments and demonstrations. Emphasis on unifying biological concepts and methods in science. Lab 3 hours. (Available for General Education, B3 Science Laboratory Activity. Students satisfy the B2 Life Science requirement by completing BIOL 106 .)"
+},
+{
+"id": "BIOL 107",
+"title": "Biological Principles II",
+"units": 3,
+"description": "Corequisite: BIOL 107L . Recommended Corequisite or Preparatory: CHEM 102 and CHEM 102L . Half of a two-semester sequence that includes BIOL 106 and BIOL 106L . Selected topics illustrating major concepts in biology, including biological chemistry, cells, molecular genetics, animal development and plant and animal physiology. Observations, experiments and demonstrations. Emphasis on unifying biological concepts and methods in science. Lecture 3 hours. (Available for General Education, B2 Life Science. Students may satisfy the B3 Science Laboratory Activity requirement by completing BIOL 107L .)"
+},
+{
+"id": "BIOL 107L",
+"title": "Biological Principles II Lab",
+"units": 1,
+"description": "Corequisite: BIOL 107 . Recommended Corequisite or Preparatory: CHEM 102 and CHEM 102L . Half of a two-semester sequence that includes BIOL 106 and BIOL 106L . Selected topics illustrating major concepts in biology, including biological chemistry, cells, molecular genetics, animal development and plant and animal physiology. Observations, experiments and demonstrations. Emphasis on unifying biological concepts and methods in science. Lab 3 hours. (Available for General Education, B3 Science Laboratory Activity. Students satisfy the B2 Life Science requirement by completing BIOL 107 .)"
+},
+{
+"id": "CHEM 101",
+"title": "General Chemistry I",
+"units": 3,
+"description": "Prerequisite: Satisfactory score on the Chemistry Placement Test (CPT) or a grade of “C” or higher (“C-” does not satisfy the prerequisite) in CHEM 100 taken at CSUN only. Corequisites: CHEM 101D and CHEM 101L . Basic course in the fundamental principles and theories of Chemistry with special emphasis on chemical calculations. Includes a discussion of the kinetic molecular theory, atomic structures, the periodic table, solutions and oxidation-reduction. (Available for General Education, B1 Physical Science. Students may satisfy the B3 Science Laboratory Activity requirement by completing CHEM 101L ). All three components of this course (CHEM 101, CHEM 101D , and CHEM 101L ) must be completed before enrollment in CHEM 102 / CHEM 102D / CHEM 102L . 3 hour lecture per week."
+},
+{
+"id": "CHEM 101D",
+"title": "Problem Solving in General Chemistry I",
+"units": 1,
+"description": "Prerequisite: Satisfactory score on the Chemistry Placement Test (CPT) or a grade of “C” or higher (“C-” does not satisfy the prerequisite) in CHEM 100 taken at CSUN only. Corequisites: CHEM 101 and CHEM 101L . Critical analysis of topics introduced in CHEM 101 . Structured group work is used to develop essential analysis and problem-solving skills. 1 hour discussion per week."
+},
+{
+"id": "CHEM 101L",
+"title": "General Chemistry I Lab",
+"units": 1,
+"description": "Prerequisite: Satisfactory score on the Chemistry Placement Test (CPT) or a grade of “C” or higher (“C-” does not satisfy the prerequisite) in CHEM 100 taken at CSUN only. Corequisites: CHEM 101 and CHEM 101D . Lab section emphasizes basic lab skills, quantitative relationships in chemistry and inorganic preparative procedures. 3 hour lab per week. (Available for General Education, B3 Science Laboratory Activity requirement provided CHEM 101 is also completed.)"
+},
+{
+"id": "CHEM 102",
+"title": "General Chemistry II",
+"units": 3,
+"description": "Prerequisites: CHEM 101 , CHEM 101D , and CHEM 101L with a minimum grade of “C-” in CHEM 101 . Corequisites: CHEM 102D and CHEM 102L . Continuation of CHEM 101 . Introduction to kinetics, gas phase and solution equilibria, electrochemistry, chemical thermodynamics and radio/nuclear chemistry. (Available for General Education, B1 Physical Science. Students may satisfy the B3 Science Laboratory Activity requirement by completing CHEM 102L ). All three components of this course (CHEM 102, CHEM 102D , and CHEM 102L ) must be completed before enrollment in CHEM 333 / CHEM 333D / CHEM 333L and/or CHEM 321/L . 3 hour lecture per week."
+},
+{
+"id": "CHEM 102D",
+"title": "Problem Solving in General Chemistry II",
+"units": 1,
+"description": "Prerequisites: CHEM 101 and CHEM 101L with a grade of “C-” or better in CHEM 101 . Corequisites: CHEM 102 and CHEM 102L . Structured group work, individual problems, and worked examples are used to develop essential problem-solving skills necessary in CHEM 102 . 1 hour discussion per week."
+},
+{
+"id": "CHEM 102L",
+"title": "General Chemistry II Lab",
+"units": 1,
+"description": "Prerequisites: CHEM 101 , CHEM 101D , and CHEM 101L with a minimum grade of “C-” in CHEM 101 . Corequisites: CHEM 102 and CHEM 102D . Lab section consists of experiments dealing with kinetics, acid-base and solubility equilibria, selected reactions of metals and nonmetals, and qualitative elemental analysis. 3 hour lab per week. (Available for General Education, B3 Science Laboratory Activity requirement provided CHEM 102 is also completed.)"
+},
+{
+"id": "CIT 101/L",
+"title": "CIT Fundamentals and Lab",
+"units": 3,
+"description": "Corequisite: CIT 101L. The course provides an introduction to the computer hardware and software skills needed to help meet the growing demand for information technology (IT) professionals. The lecture portion of the course introduces the fundamentals of computer hardware and software management, and introduces key IT concepts including security, networking, and professional responsibilities. The lab portion of the course provides hands-on practice in the management of computing systems and the troubleshooting of technical problems. Two hour lecture and three hour laboratory per week."
+},
+{
+"id": "CIT 160/L",
+"title": "Internet Technologies and Lab",
+"units": 3,
+"description": "Corequisite: CIT 160L. Architecture of the Internet; Internet protocols, including http, ftp, telnet; browser technologies; current developments in Internet technologies and usage characteristics; Hypertext; self descriptive text; webpage design; website design; ADA compliance; commercialization of the Internet; role of the Internet in CIT. Lab: 3 hours per week."
+},
+{
+"id": "CIT 210/L",
+"title": "Deployment and Management of Operating Systems and Lab",
+"units": 4,
+"description": "Prerequisites: Grade of “C-” or better in CIT 101/L and COMP 122/L ; Lower division writing requirement. Corequisite: CIT 210L. Introduction to the basic components of CIT systems, including networking, web systems, databases, scripting, system administration and maintenance, and system integration. A deeper study of operating system principles, network architecture and resource management, including shared resources."
+},
+{
+"id": "CIT 270/L",
+"title": "Integrative Programming and Lab",
+"units": 4,
+"description": "Prerequisites: Grade of “C-” or better in CIT 160/L and COMP 182/L ; Grade of “C-” or better in MATH 103 , MATH 150A or MATH 255A . Corequisite: CIT 270L. Role of integrative programming in information technology: operating systems, system management, application reuse. Tools and techniques for integrative programming, such as Perl, TCL/tk, VBscript and Python. Script programming development environments. Role of scripting in system installation and management. Client-server architecture. Interface management, wrappers, facades, brokers and proxies. XML and XML-related technologies, with emphasis on data exchange for application/system integration. Integration technologies, such as web services, Ruby on Rails, CORBA and DCOM. Integration platforms, such as .net and J2EE. Lab: 3 hours per week."
+},
+{
+"id": "CIT 360/L",
+"title": "CIT System Management and Lab",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in CIT 210/L and CIT 270/L . Corequisite: CIT 360L. Overview of enterprise system architecture, principles and practices of systems administration and system management including firewalls and proxy servers; networked file systems; user account management; resources allocation, installation and configuration of operating systems, startup and shutdown, booting, performance monitoring, storage backup and restore; system administration tools; system maintenance, user support issues, web administration; integration of network, storage, system resources to meet user needs and enterprise goals and objectives, roles and responsibilities of a system administrator. Lab portion of the course will provide hands-on implementation and troubleshooting exercises. 2 hours of lecture and 3 hours of laboratory per week."
+},
+{
+"id": "CIT 384/L",
+"title": "Web Development and Hosting and Lab",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in CIT 270/L and CIT 360/L . Corequisite: CIT 384L. High-level understanding of TCP/IP protocol stack as it exists in practice, including example protocols. Packet capture and traffic analysis. System and software architectures for web applications, including hosting and horizontal scaling of web and database servers. Principles of website design at front-end, back-end and database tiers. Web service technology using AJAX and JSON. Security, privacy and reliability issues. 2 hours of lecture and 3 hours of laboratory per week. Credit not allowed for both CIT 384/L and COMP 484/L ."
+},
+{
+"id": "CIT 425/L",
+"title": "Information and Systems Security and Lab",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in CIT 360/L and IS 435 . Corequisite: CIT 425L. This course will provide a comprehensive introduction and study into a broad selection of contemporary information systems security issues, concepts and policies, including the survey of state-of-the art technology used to address security problems. Topics of study include the basic principles of information systems security, including cryptography, identifications and authentications, access control models and mechanisms, multilevel database security, Internet security, planning and administering security, risk analysis, social issues such as individual privacy, and the role of public policy. The students will gain an understanding of the threats to information resources and learn about counter measurements and their limitations. 2 hours of lecture and 3 hours of laboratory per week. Credit not allowed for both CIT 425/L and COMP 424 ."
+},
+{
+"id": "CIT 480/L",
+"title": "CIT System Design and Implementation I and Lab",
+"units": 3,
+"description": "Prerequisite: Grade of “C-” or better in IS 451 . Corequisites: CIT 384/L ; CIT 480L. CIT senior project first semester includes project proposal, methods and processes, feasibility studies, teamwork, CASE tools, work breakdown structure, estimating and budgeting, schedule planning, peer reviews and inspections, and technical presentation. Professional communication. Teamwork concepts and issues. Organizational context. Professional and ethical issues, roles and responsibilities. Two hour lecture and three hour laboratory per week."
+},
+{
+"id": "CIT 481/L",
+"title": "CIT System Design and Implementation II and Lab",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in CIT 480/L . Corequisite: CIT 481L. CIT senior project second semester includes system/software design, functional and non-functional testing, system and acceptance testing, schedule management and tracking, delivery and deployment planning, social contexts of computing, standards and certification issues such as ISO, CMMI, technical presentation, technical documentation, legal issues in computing, intellectual property. Lab: 3 hours per week."
+},
+{
+"id": "CIT 488",
+"title": "Advanced Practicum in Information Technology",
+"units": 2,
+"description": "Prerequisite: Department consent. This is a practicum designed to extend and enhance the information and concepts within the CIT curriculum. The focus of this course is to provide students with hands-on experience in the design, deployment, maintenance, and ongoing support of IT-based systems. Students will design scalable web applications, manage user and system configurations, and troubleshoot and benchmark deployed systems. Lab exercises will team students with application programmers in a dev-ops scenario. Opportunities to manage campus-based computing systems, under faculty supervision, are provided. 6 lab hours per week. May be taken three times for credit. (Cross-listed with COMP 488 .)"
+},
+{
+"id": "COMP 100",
+"title": "Computers: Their Impact and Use",
+"units": 3,
+"description": "Not open to Computer Science majors. Introduction to the uses, concepts, techniques and terminology of computing. Places the possibilities and problems of computer use in historical, economic and social contexts. Shows how computers can assist in a wide range of personal, commercial and organizational activities. Typical computer applications, including word processing, spreadsheets and databases. (Available for General Education, E Lifelong Learning.) (IC)"
+},
+{
+"id": "COMP 102/L",
+"title": "Programming for Data Applications and Lab",
+"units": 3,
+"description": "Prerequisite: Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent. Corequisite: COMP 102L. Programming, using the Python programming language, with a focus on data manipulation and processing in contexts outside of traditional computing. No prior programming experience is required. Lab: 3 hours per week. (Available for General Education, Basic Skills B4 Mathematics and Quantitative Reasoning.)"
+},
+{
+"id": "COMP 108",
+"title": "Orientation to Computer Science",
+"units": 3,
+"description": "Prerequisite: Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent . Not a required course in the major. Recommended for incoming Computer Science majors with limited computing experience as well as those considering a major in Computer Science. Introduction to the Computer Science major and profession. Main focus on developing problem solving, algorithm development and programming skills, and acquiring critical thinking abilities, especially when applied to computer science. Additional emphasis on orientation to the university, campus resources, study skills, motivation and career awareness."
+},
+{
+"id": "COMP 110/L",
+"title": "Introduction to Algorithms and Programming and Lab",
+"units": 4,
+"description": "Prerequisite: Grade of “C-” or better in MATH 102 , MATH 103 , MATH 104, MATH 105 , MATH 150A or MATH 255A . Corequisite: COMP 110L. Introduction to algorithms, their representation, design, structuring, analysis and optimization. Implementation of algorithms as structured programs in a high level language. Lab: 3 hours per week."
+},
+{
+"id": "COMP 111A/L",
+"title": "Introduction to Algorithms and Programming A and Lab",
+"units": 3,
+"description": "Prerequisite: Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent. Corequisite: COMP 111AL. Recommended for incoming Computer Science majors with minimal prior experience programming in a high level language. Introduction to the Computer Science major and profession with a focus on developing problem solving, algorithm development and programming skills, and acquiring critical thinking abilities, especially when applied to computer science. The first of a two-course sequence for those not ready to enroll in COMP 110/L . Completion of COMP 111A/L and COMP 111B/L will provide credit equivalent to COMP 110/L . Not available for course credit if grade of “C” or better has been received for COMP 108 or COMP 110/L . Lab: 3 hours per week."
+},
+{
+"id": "COMP 111B/L",
+"title": "Introduction to Algorithms and Programming B and Lab",
+"units": 3,
+"description": "Prerequisites: COMP 111A/L ; Grade of “C-” or better in MATH 102 , MATH 103 , MATH 104, MATH 105 , MATH 150A or MATH 255A . Corequisite: COMP 111BL. Introduction to algorithms, their representation, design, structuring, analysis and optimization. Implementation of algorithms as structured programs in a high level language. The second of a two-course sequence for those not ready to enroll in COMP 110/L . Completion of COMP 111A/L and COMP 111B/L will provide credit equivalent to COMP 110/L . Not available for course credit if grade of “C” or better has been received for COMP 108 or COMP 110/L . Lab: 3 hours per week."
+},
+{
+"id": "COMP 122/L",
+"title": "Computer Architecture and Assembly Language and Lab",
+"units": 4,
+"description": "Prerequisites: Grade of “C-” or better in COMP 110/L or COMP 111B/L ; Grade of “C-” or better in MATH 103 , MATH 104, MATH 105 , MATH 150A or MATH 255A ; Lower division writing requirement. Corequisite: COMP 122L. Introduction to computer architecture, assembly language programming, system software and computer applications. Number systems and data representation. Internal organization of a computer. Primitive instructions and operations. Assembly language. Integrated lecture/lab environment. Lab: 3 hours per week."
+},
+{
+"id": "COMP 182/L",
+"title": "Data Structures and Program Design and Lab",
+"units": 4,
+"description": "Prerequisites: Grade of “C-” or better in COMP 110/L or COMP 111B/L ; MATH 103 , MATH 104, MATH 105 , MATH 150A or MATH 255A ; Lower division writing requirement. Corequisite: COMP 182L. Introduction to data structures and the algorithms that use them. Review of composite data types, such as arrays, records, strings and sets. Role of the abstract data type in program design. Definition, implementation and application of data structures, such as stacks, queues, linked lists, trees and graphs. Recursion. Use of time complexity expressions in evaluating algorithms. Comparative study of sorting and searching algorithms. Lab: 3 hours per week."
+},
+{
+"id": "COMP 196A-Z",
+"title": "Experimental Topics Courses in Computer Science",
+"units": 4,
+"description": "Course content to be determined."
+},
+{
+"id": "COMP 222",
+"title": "Computer Organization",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in COMP 122/L and COMP 182/L . Extension of basic addressing concepts to more advanced addressability, such as base register and self-relative addressing. Comparative computer architecture focusing on such organizations as multiple register processors and stack machines. Basics of virtual memory input-output. Introduction to the concept of microprogrammable systems. Low-level language translation process associated with assemblers. System functions such as relocatable loading and memory management. Application of data structure and hashing techniques to the above. Other related topics."
+},
+{
+"id": "COMP 256/L",
+"title": "Discrete Structures for Computer Science and Lab",
+"units": 4,
+"description": "Prerequisites: Grade of “C-” or better in each of COMP 182/L , MATH 150A , and PHIL 230 . Corequisite: COMP 256L. Study of discrete mathematical structures and proof techniques as used in computer science. Discrete structures, such as functions, relations, sets, graphs and trees. Proof techniques, such as proof by induction, proof by contradiction and proof by cases. Counting techniques. Lab: 3 hours per week."
+},
+{
+"id": "COMP 282",
+"title": "Advanced Data Structures",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in COMP 182/L and MATH 150A . Introduction to advanced data structures (particularly persistent structures) using object-oriented design. Main memory structures, hash tables and trees. Architectural foundations for files. Large-scale sorting. Hash-based persistent structures. Indexed files. Introduction to databases."
+},
+{
+"id": "COMP 296A-Z",
+"title": "Experimental Topics Courses in Computer Science",
+"units": 4,
+"description": "Course content to be determined."
+},
+{
+"id": "COMP 300",
+"title": "Computer Fluency",
+"units": 3,
+"description": "Prerequisite: Completion of the lower division writing requirement. Does not provide credit toward Computer Science major. Study of fundamental computing concepts related to: information technology, data and its digital representation, technological power, computing limitations and social impact. Survey of essential and advanced applications designed to process different forms of information other than text. Promote such computing skills as basic algorithmic thinking, debugging, logical reasoning and critical use of information. Develop capabilities for applying the technology. (Available for General Education, E Lifelong Learning.) (IC) (WI)"
+},
+{
+"id": "COMP 310",
+"title": "Automata, Languages and Computation",
+"units": 3,
+"description": "Prerequisite: Grade of “C-” or better in either COMP 256/L or MATH 326 . Study of the relation of languages (defined as sets of strings) and machines for processing these languages, with emphasis on classes of languages and corresponding classes of machines. Phrase structure languages and grammar. Types of grammar and classes of languages. Regular languages and finite state automata. Context-free languages and pushdown automata. Unrestricted languages and Turing Machines. Computability models of Turing, Church, Markov and McCarthy. Applications to programming languages, compiler design, and program design and testing."
+},
+{
+"id": "COMP 322/L",
+"title": "Introduction to Operating Systems and System Architecture and Lab",
+"units": 4,
+"description": "Prerequisite: “C-” or better in COMP 222 or CIT 210/L , or ECE 422 and ECE 425/L . Corequisite: COMP 322L. Examination of the principal types of systems, including batch, multi-programming and time-sharing. Discusses networked system. Considers the salient problems associated with implementing systems, including interrupt of event driven systems, multitasking, storage and database management and input-output. Emphasizes some of the simple algorithms used to solve common problems encountered, such as deadlocks, queue service and multiple access to data. Projects are implemented to reinforce the lectures. One 3-hour lab per week."
+},
+{
+"id": "COMP 324",
+"title": "Computer Networking and Security",
+"units": 3,
+"description": "Prerequisite: Grade of “C-” or better in COMP 282 . Architecture of networks and the Internet, Internet protocols, network layers. Analysis of the need for computer system and network security, operating system and network security techniques. Societal issues related to securing computers and networks."
+},
+{
+"id": "COMP 333",
+"title": "Concepts of Programming Languages",
+"units": 3,
+"description": "Prerequisite: Grade of “C-” or better in COMP 282 . Discussion of issues in the design, implementation and use of high-level programming languages through a historical framework, including how languages reflect different design philosophies and use requirements and the technical issues in the design of main abstraction constructs of programming languages. Other approaches to imperative or object-oriented programming, functional programming, logical programming and parallel programming."
+},
+{
+"id": "COMP 380/L",
+"title": "Introduction to Software Engineering and Lab",
+"units": 3,
+"description": "Prerequisites: “C-” or better in CIT 270/L or COMP 282 ; “C-” or better in PHIL 230 or ECE 320/L ; and GE Basic Skills Section A1 Oral Communication. Corequisite: COMP 380L. Concepts and techniques for systems engineering, requirements analysis, design, implementation and testing of large-scale computer systems. Principles of software engineering for production of reliable, maintainable and portable software products. Emphasis on object-oriented analysis and design techniques. Topics include unit, integration and systems testing, configuration management, software quality assurance practices and an introduction to Computer Aided Software Engineering (CASE). This is a lecture portion of a course in software engineering involving the design and partial implementation of a software system as a group project. Lab: 3 hours per week."
+},
+{
+"id": "COMP 396A-Z",
+"title": "Experimental Topics Courses in Computer Science",
+"units": 4,
+"description": "Course content to be determined."
+},
+{
+"id": "COMP 410",
+"title": "Logic Programming",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in COMP 380/L . Programming techniques in the logic programming language PROLOG. Prenex conjunctive normal form and grammatical algorithms. Tableaux, sequenzen, resolution and other semi-decision procedures. Closures of relations, fixed point theory, control mechanisms, relationship to functional programming. Available for graduate credit."
+},
+{
+"id": "COMP 424",
+"title": "Computer System Security",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in COMP 324 , or IS 435 . Analysis of the need for computer system security and the security techniques in operating systems, databases and computer networks. Supporting techniques, such as auditing, risk analysis and cost-benefit tradeoffs, are discussed. Available for graduate credit."
+},
+{
+"id": "COMP 429",
+"title": "Computer Network Software",
+"units": 3,
+"description": "Prerequisite: Grade of “C-” or better in COMP 324 . Basic software design and analysis considerations in networking computers into coherent, cooperating systems capable of processing computational tasks in a distributed manner. Network topology, routing procedures, message multiplexing and process scheduling techniques. Available for graduate credit."
+},
+{
+"id": "COMP 430",
+"title": "Language Design and Compilers",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in COMP 310 and COMP 380/L . Examination of the issues involved in the design and subsequent implementation of programming languages. Considerations of implementation difficulties, including various features in a programming language. Tools and techniques to facilitate both the processing of programming languages and the building of programming processors. Available for graduate credit."
+},
+{
+"id": "COMP 440",
+"title": "Database Design",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in COMP 380/L . Database structure, including: structure definition, data models, semantics of relations and operation on data models. Database schemas, including element definition and use and manipulation of the schema. Elements of implementation. Algebra of relations on a database. Hierarchical databases. Discussion of information retrieval, reliability, protection and integrity of databases. Available for graduate credit."
+},
+{
+"id": "COMP 442",
+"title": "Machine Learning Principles",
+"units": 3,
+"description": "Prerequisites: COMP 182/L and MATH 444 ; or Grades of “C-” or better in COMP 380/L and MATH 340 . A study of the concepts, principles, techniques, and applications of machine learning. Topics include concept-based learning, information-based learning (decision trees and ID3 algorithms), rule-based learning (association rules, learning ordered rules, learning unordered rules, and descriptive rule learning), distance-based learning (nearest neighbor algorithms), probability-based learning (Bayesian classifiers and networks), and error-based learning (perceptron, multivariable linear regression with gradient descent, nonlinear and multidimensional models, artificial neural networks, and support vector machines). Model ensembles learning and reinforcement learning are also discussed. Available for graduate credit. Graduate students will be required to complete advanced projects."
+},
+{
+"id": "COMP 465/L",
+"title": "Computer Graphic Systems and Design and Lab",
+"units": 3,
+"description": "Prerequisite: Grade of “C-” or better in MATH 262 . Corequisite: COMP 465L. Fundamental concepts of computer graphics. Graphics devices; graphics languages; interactive systems. Applications to art, science, engineering and business. Trade-offs between hardware devices and software support. Lab: 3 hours per week. Available for graduate credit."
+},
+{
+"id": "COMP 467",
+"title": "Multimedia Systems Design",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in COMP 380/L . Study of fundamentals of multimedia storage, processing, communication, presentation and display by digital means with emphasis on audio, still images and video media. Includes sampling theory, compression techniques and synchronization. Discussion of hypermedia and methodology issues. Multimedia programming; software tools for authoring multimedia applications and interfaces. Available for graduate credit."
+},
+{
+"id": "COMP 482",
+"title": "Algorithm Design and Analysis",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in COMP 282 ; Grade of “C-” or better in any of COMP 256/L , MATH 32 0, or MATH 326 . The analysis of algorithms, in terms of time and space complexity for best/average/worst case execution using asymptotic notation; the application of standard algorithmic approaches, including greedy, divide and conquer, and dynamic programming, to algorithm design; and a review of classical algorithms, including sorting, searching, and graph algorithms."
+},
+{
+"id": "COMP 484/L",
+"title": "Web Engineering I and Lab",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in any of COMP 322/L , COMP 380/L , or CIT 360 . Corequisite: COMP 484L. Internet infrastructure and the underlying networking technologies. Study of system and software architectures for web applications, e-business and e-commerce systems. Principles of website design. Advances in web-engineering technologies. Principles of web-based based transaction processing. XML and the associated technologies. Web service technology. Security and privacy issues. Study of the emerging Internet technologies. Available for graduate credit. 2 hours of lecture and three hours of lab per week."
+},
+{
+"id": "COMP 485",
+"title": "Human-Computer Interaction",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in either COMP 380/L or CIT 360 . Examines the information exchange between humans and computer systems. Discusses aspects of input/output devices, software engineering and human factors with respect to human-computer interactions. Topics include text and graphic display; user modeling; program design, debugging, complexity and comprehension; and current research studies and methodologies. Available for graduate credit."
+},
+{
+"id": "COMP 488",
+"title": "Advanced Practicum in Information Technology",
+"units": 2,
+"description": "Prerequisite: Department consent. This is a practicum designed to extend and enhance the information and concepts within the COMP curriculum. The focus of this course is to provide students with hands-on experience in the design, development, and deployment of IT-based systems. Students will gain practice in the development of web applications deployed at scale, as well as directly interface with IT infrastructure support in a dev-ops scenario. Opportunities to develop and manage campus-based computing systems, under faculty supervision, are provided. 6 lab hours per week. May be taken three times for credit. (Cross-listed with CIT 488 .)"
+},
+{
+"id": "COMP 490/L",
+"title": "Senior Design Project I and Lab",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in COMP 380/L . Corequisite: COMP 490L. Project-oriented course to allow students to apply their knowledge of software engineering to the design and implementation of a system to solve a real-world problem. Students select and specify a suitable problem, investigate design alternatives and select an appropriate one, implement a solution and verify and validate the result, all as part of a team effort. The role of digital computers in modern society are investigated, including the dangers of computer misuse, as well as the proper and intelligent use of computers. Ethical concerns of software professionals are studied. Lab: 3 hours per week."
+},
+{
+"id": "COMP 491/L",
+"title": "Senior Design Project II and Lab",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in COMP 490/L . Corequisite: COMP 491L . Project-oriented course to allow students to apply their knowledge of software engineering to complete the implementation and testing of the team-based senior design project they proposed and designed in COMP 490/L. Topics in this course include Agile software development process, software project management and risk management, verification and validation of software requirements, user documentation, effective communication through technical writing and oral presentation. Ethical concerns of software professionals and social issues are also discussed. Lab: 3 hours per week."
+},
+{
+"id": "COMP 492",
+"title": "Projects in Data Science",
+"units": 3,
+"description": "Prerequisites: Grade of “C-” or better in both COMP 442 and MATH 445 . Students will gain practical experience in the field of data science by applying their knowledge of software engineering and statistical data analysis to one or more real datasets. Students select and specify a suitable data analysis problem, investigate questions and hypotheses that arise from the real dataset(s), and use programming, system implementation, and statistical analysis to find answers to those hypotheses. The projects are conducted in groups and each group is required to produce a written project report at the end of the semester as well as an oral presentation to the departments and/or their peers. This course synthesizes concepts introduced in both Computer Science and Math prerequisite courses."
+},
+{
+"id": "COMP 494A-C",
+"title": "Academic Internship",
+"units": 3,
+"description": "Prerequisites: Junior standing or above in major; Prior approval of the department. Academic internship training program. Supervised off-campus professional computing experience for selected computer science students. Academic internship units do not count toward General Education units or major requirements. Maximum of 6 units of enrollment is allowed. Only one enrollment per semester permitted. (Credit/No Credit only)"
+},
+{
+"id": "COMP 496A-Z",
+"title": "Experimental Topics Courses in Computer Science",
+"units": 4,
+"description": "Course content to be determined."
+},
+{
+"id": "COMP 499A-C",
+"title": "Independent Study",
+"units": 3,
+"description": "Independent Study"
+},
+{
+"id": "COMP 502",
+"title": "Programming for Data Science and Analytics",
+"units": 3,
+"description": "Prerequisite: Admission to M.S. in Engineering Management or instructor consent. A study of fundamental concepts and techniques of programming and problem-solving techniques for data science in Python. Topics include Python basics, data visualization in Python, and the use of Python libraries to perform data manipulation and analysis. Does not provide credit toward the Minor in Computer Science, B.S. in Computer Science, M.S. in Computer Science, or M.S. in Software Engineering."
+},
+{
+"id": "COMP 521/L",
+"title": "Advanced Operating Systems and Lab",
+"units": 3,
+"description": "Prerequisite: COMP 322/L . Corequisite: COMP 521L . In-depth discussion of selected issues related to the study of operating systems. Areas of coverage may include concurrency issues, resource allocation, storage management and multiprocessor environments. Discusses underlying theory and algorithms related to the issues."
+},
+{
+"id": "COMP 522",
+"title": "Embedded Applications",
+"units": 3,
+"description": "Prerequisites: COMP 322/L . Embedded systems present cost effective, challenging and flexible computational platforms. Instruction in the unique aspects of embedded systems including architectures, instruction sets, development environments, concurrent programming, networking, applications of embedded platforms, data acquisition from sensors and interaction with surrounding environment."
+},
+{
+"id": "COMP 528",
+"title": "Mobile Computing",
+"units": 3,
+"description": "Prerequisites: COMP 322/L or COMP 380/L . Issues related to the design, development, networking, and deployment of mobile computing system for pervasive and mobile applications."
+},
+{
+"id": "COMP 528L",
+"title": "Mobile Computing Laboratory",
+"units": 1,
+"description": "Prerequisites: COMP 322/L or COMP 380/L . Issues related to the design, development, networking, and deployment of mobile computing system for pervasive and mobile applications. 3 hours of laboratory per week."
+},
+{
+"id": "COMP 529/L",
+"title": "Advanced Network Topics and Lab",
+"units": 3,
+"description": "Prerequisites: COMP 429 ; MATH 340 . Corequisite: COMP 529L. Architectural principles: naming, addressing, routing; congestion control, traffic management, QoS; wireless networks; overlay networks and virtualization; queueing theory; measurements; network security; switching and routing; content distribution; and proposals for future Internet structures."
+},
+{
+"id": "COMP 535/L",
+"title": "Parallel and Distributed Computing and Lab",
+"units": 3,
+"description": "Prerequisites: COMP 282 and COMP 322/L . Corequisite: COMP 535L. A study of the concepts, principles, techniques and applications of parallel and distributed computing. Topics include system architectures, parallel programming patterns, computer cluster architectures, job scheduling and resource management, GPU architecture and programming, virtual machine and virtualization, distributed storage and file systems, cloud computing, with focus on the state-of-the-art tools and technologies. Lab portion of this course provides hands-on implementation of parallel and distributed programs. Lab: 3 hours per week."
+},
+{
+"id": "COMP 539",
+"title": "Network Infrastructure",
+"units": 3,
+"description": "Prerequisite: COMP 424 or COMP 429 . Topics regarding the implementation and administration of network and information infrastructure components will be presented. Issues covered include security administration, packet filtering, proxy services and virus protection. Fundamentals of administering information services such as SMTP, DNS, LDAP and HTTP will be investigated. Internet infrastructure administration and routing protocols such as RIP, BGP and link redundancy will also be explored."
+},
+{
+"id": "COMP 541",
+"title": "Data Mining",
+"units": 3,
+"description": "Prerequisites: COMP 380/L or equivalent; MATH 340 or MATH 341 or equivalent. Recommended Preparatory: Knowledge of Python programming . A study of the concepts, theories, techniques, and applications of data mining. Topics include data collection, data exploration, data preprocessing, data warehousing, OLAP, data modeling, model evaluation and deployment. Various data mining modeling techniques such as frequent pattern mining and clustering methods are addressed. Students will apply data mining techniques to solve problems in different applications (such as healthcare, science, engineering, manufacturing, energy, transportation, agriculture, government, and education)."
+},
+{
+"id": "COMP 542",
+"title": "Machine Learning",
+"units": 3,
+"description": "Prerequisites: COMP 380/L or equivalent; MATH 262 or equivalent; MATH 340 or MATH 341 or equivalent. Recommended Preparatory: Knowledge of Python programming . A study of the concepts, theories, techniques, and applications of machine learning. Students will get exposure to a broad range of machine learning methods and hands on practice on real data. Topics may include feature selection, feature transformation, dimensionality reduction, concept-based learning, distance-based learning, Bayesian classification and networks, regression analysis, kernel methods, support vector machines, decision trees, explainable AI, basic neural networks, and machine learning on the cloud."
+},
+{
+"id": "COMP 545",
+"title": "Cloud Computing",
+"units": 3,
+"description": "Prerequisite: COMP 322/L . A study of the concepts, principles, techniques and applications of cloud computing. Topics include cloud infrastructures, cloud mechanisms, cloud architectures, cloud-base storage, and cloud delivery models, with focus on state-of-the-art tools and technologies. Students will gain hands-on experience through projects utilizing public cloud infrastructures."
+},
+{
+"id": "COMP 560",
+"title": "Expert Systems",
+"units": 3,
+"description": "Prerequisite: COMP 569 . Extensive introduction to the concepts and techniques of expert systems. Rationale for such systems, including evaluation of prospective domains. Explores existing systems, those under development and likely future areas. Basic architecture is demonstrated using both example and rule-based systems. Commercial tools for building expert systems are surveyed and evaluated. Knowledge acquisition methods. Guidelines given for planning and managing development projects."
+},
+{
+"id": "COMP 565",
+"title": "Advanced Computer Graphics",
+"units": 3,
+"description": "Prerequisites: COMP 322/L . This course will cover the theory, design, implementation and application of advanced computer graphics environments. Accelerated 3D graphics APIs; the modeling and simulation of light, sound, physical objects, motion and collisions; and user interaction in single- and multi-user virtual environments will be studied. The application domain for this class is interactive 3D computer games, scientific visualization and virtual reality."
+},
+{
+"id": "COMP 569",
+"title": "Artificial Intelligence",
+"units": 3,
+"description": "Prerequisites: COMP 380/L or equivalent; MATH 262 or equivalent; MATH 340 or MATH 341 or equivalent. A study of concepts, theories, and techniques of artificial intelligence. Focus is on complex problem-solving strategies for real world applications. Topics may include knowledge representation, logic and reasoning methods, state space search, heuristic search, game playing, question answering, symbol-based learning, reinforcement learning, evolutionary computing, probabilistic methods, introductory machine learning, and programming in AI environments."
+},
+{
+"id": "COMP 582",
+"title": "Software Requirements Analysis and Specification",
+"units": 3,
+"description": "Prerequisites: COMP 380/L . An in-depth study of the early phases of the software development life cycle commonly called software requirements analysis and specification. Topics include the gathering of both functional and nonfunctional requirements, customer communication, requirements prototyping, requirements modeling, requirements validation, the documentation of requirements in terms of a formal software requirements specification, and the management of software requirements."
+},
+{
+"id": "COMP 583",
+"title": "Software Engineering Management",
+"units": 3,
+"description": "Prerequisites: COMP 380/L . Provides a framework for understanding software engineering management models, technologies, trends, tools and planning processes. Emphasizes the development of an individualized approach to managing software teams, projects and systems. The role of management as an increasingly critical factor in software engineering is examined."
+},
+{
+"id": "COMP 584",
+"title": "Advanced Web Engineering",
+"units": 3,
+"description": "Prerequisites: COMP 380/L . A study of the concepts, principles, techniques and methods of Web engineering. Topics include requirements engineering, modeling and architectures, design and technologies, testing, operation and maintenance, Web project management, application development process, usability, and performance and security of Web applications. Technologies, business models and strategies and societal issues of Web 2.0 and Semantic Web also are discussed."
+},
+{
+"id": "COMP 585",
+"title": "Graphical User Interfaces",
+"units": 3,
+"description": "Prerequisites: COMP 322/L , COMP 380/L . The design, development and analysis of programs requiring graphical, direct manipulation and user interfaces (GUIs) will be examined. The majority of modern software includes a GUI. The development tools, environments and style guides for common GUIs will be used in course assignments and discussed in lecture. The course involves the design and development of several GUI programs. The aesthetic and human computer interaction aspects and future trends in GUIs design and development also will be reviewed."
+},
+{
+"id": "COMP 586",
+"title": "Object-Oriented Software Development",
+"units": 3,
+"description": "Prerequisites: COMP 322/L , COMP 380/L . Review of object-oriented concepts. Comparison with functional methods. Benefits and pitfalls of object orientation. Fundamentals of object-oriented modeling—associations, links and states. Survey of object-oriented development methods. In-depth study of a current object-oriented method. Object-oriented software requirements analysis and modeling. Object-oriented preliminary design. Designing concurrent and multiprocessor systems. Object-oriented detailed design. Object-oriented and object-based implementations. Object-oriented testing."
+},
+{
+"id": "COMP 587",
+"title": "Software Verification and Validation",
+"units": 3,
+"description": "Prerequisites: COMP 380/L . An-in depth study of verification and validation strategies and techniques as they apply to the development of quality software. Topics include test planning and management, testing tools, technical reviews, formal methods and the economics of software testing. The relationship of testing to other quality assurance activities as well as the integration of verification and validation into the overall software development process are also discussed."
+},
+{
+"id": "COMP 589",
+"title": "Software Metrics",
+"units": 3,
+"description": "Prerequisites: COMP 380/L ; MATH 340 . The role of metrics and quantitative models in software development. Product metrics, process metrics, measurement models and techniques for empirical validation. Measurement and analysis. Implementation of a metrics program. Measuring software size, complexity and functionality at different stages of software development. Use of measures to predict effort and schedule required for software projects. Measures of software quality. Analyzing defect data to predict software reliability. Performance measures. Management applications for metrics. Tools that support metrics collection, analysis, summary and presentation."
+},
+{
+"id": "COMP 595A-Z",
+"title": "Experimental Topics Courses",
+"units": 3,
+"description": "Course content to be determined."
+},
+{
+"id": "COMP 598A-Z",
+"title": "Advanced Selected Topics",
+"units": 4,
+"description": "Prerequisite: Instructor consent."
+},
+{
+"id": "GEOG 101",
+"title": "The Physical Environment",
+"units": 3,
+"description": "Study of the natural environment–nature, distribution and relationships of climate, landforms, vegetation, hydrology and soils. (Available for General Education, B1 Physical Science.)"
+},
+{
+"id": "GEOG 102",
+"title": "Physical Geography Lab",
+"units": 1,
+"description": "Corequisite: GEOG 101 . Observations, experiments and demonstrations designed to familiarize students with techniques utilized by physical geographers. 2 hours lab."
+},
+{
+"id": "GEOG 103",
+"title": "Weather",
+"units": 3,
+"description": "Study of atmospheric processes. (Available for General Education, B1 Physical Science.)"
+},
+{
+"id": "GEOG 105",
+"title": "Weather Lab",
+"units": 1,
+"description": "Corequisite: GEOG 103 . Observations, experiments and demonstrations designed to familiarize students with the nature of California’s weather and climate. 2 hours lab per week."
+},
+{
+"id": "GEOL 101",
+"title": "Geology of Planet Earth",
+"units": 3,
+"description": "Studies of the geologic materials and processes that shape our Earth and environment are explored as they relate to our everyday lives. Topics include global tectonics; earthquakes and other geologic hazards; glacial, river and coastal processes that form our landscapes; water, mineral and energy resources; and waste disposal and pollution.Students may not receive credit for both GEOL 100 and GEOL 101. 3 hours lecture, field trip. (Available for General Education, B1 Physical Science. Students may satisfy the B3 Science Laboratory Activity requirement by completing GEOL 102 .)"
+},
+{
+"id": "GEOL 102",
+"title": "Geology of Planet Earth Lab",
+"units": 1,
+"description": "Recommended Corequisite or Preparatory: GEOL 100 or GEOL 101 . Identification of rocks and minerals. Introduction to topographic maps and how they are used to interpret geologic processes and geologic history. Interpretation of geologic maps and data relating to earthquakes and plate tectonics. 3 hours lab, field trips. (Available for General Education, B3 Science Laboratory Activity requirement provided either GEOG 100 or GEOL 101 is completed.)"
+},
+{
+"id": "GEOL 110",
+"title": "The Fossil Record of Ancient Life on Earth",
+"units": 3,
+"description": "Introduction to the dynamic study of the Earth’s evolution, including changes in the geosphere, biosphere, hydrosphere, and atmosphere. This course focusses on how these changes, woven into the fabric of geologic time, affected major groups of plants and animals, including dinosaurs and humans. Students may not receive credit for both GEOL 110 and GEOL 113 . (Available for General Education, B1 Physical Science or B2 Life Science.)"
+},
+{
+"id": "GEOL 112",
+"title": "Earth and Life Through Time Lab",
+"units": 1,
+"description": "Corequisite: GEOL 113 . Course content includes introduction to fossil, relative-age relationships and construction and interpretation of maps and cross-sections that emphasize paleogeography and sedimentary rocks. 3 hours lab, 1-day field trip. (Available for General Education, B3 Science Laboratory Activity requirement provided GEOL 113 is also completed.)"
+},
+{
+"id": "MATH 102",
+"title": "Pre-Calculus I",
+"units": 3,
+"description": "Prerequisites: Listed in Table 1 . A preparation for the algebra necessary for calculus. This course is intended for computer science, engineering, mathematics, and natural science majors. It builds on student’s familiarity with linear, quadratic, and rational expressions to achieve fluent proficiency in analyzing the local and global behavior of functions involving such expressions. Not open to students who have credit in MATH 105 . (Available for General Education, Basic Skills B4 Mathematics and Quantitative Reasoning.)"
+},
+{
+"id": "MATH 103",
+"title": "Mathematical Methods for Business",
+"units": 3,
+"description": "Prerequisites: Listed in Table 1 . Concepts and applications of algebra and calculus to business. Topics include functions, systems of equations, matrices, the derivative and business-related topics in calculus. (Available for General Education, Basic Skills B4 Mathematics and Quantitative Reasoning.)"
+},
+{
+"id": "MATH 105",
+"title": "Pre-Calculus II",
+"units": 5,
+"description": "Prerequisites: Listed in Table 1 . A preparation for the trigonometric, exponential, and logarithmic functions used in calculus. This course is intended for computer science, engineering, mathematics, and natural science majors. This course builds on student’s familiarity with exponential, logarithmic, and trigonometric expressions to achieve proficiency in analyzing the local and global behavior of functions involving such expressions. (Available for General Education, Basic Skills B4 Mathematics and Quantitative Reasoning.)"
+},
+{
+"id": "MATH 150A",
+"title": "Calculus I",
+"units": 5,
+"description": "Prerequisites: Listed in Table 1 . Limits, derivatives, and applications of differentiation. Definite and indefinite integrals. The fundamental theorem of calculus and applications of integration. (Available for General Education, Basic Skills B4 Mathematics and Quantitative Reasoning.)"
+},
+{
+"id": "MATH 150B",
+"title": "Calculus II",
+"units": 5,
+"description": "Prerequisites: Listed in Table 1 . Techniques of integration and improper integrals. Sequences and series. Power series and Taylor polynomials. Parametric and polar coordinates. Vectors and solid geometry."
+},
+{
+"id": "MATH 255A",
+"title": "Calculus for the Life Sciences I",
+"units": 3,
+"description": "Prerequisites: Listed in Table 1 . Knowledge of trigonometry is assumed. First semester of a brief course in calculus. Topics include calculus of functions of one real variable, techniques of differentiation, applications to graphing, optimization problems, and an introduction to integration. Applications to life sciences are emphasized. Not open for credit to students who have successfully completed MATH 150A . (Available for General Education, Basic Skills B4 Mathematics and Quantitative Reasoning.)"
+},
+{
+"id": "MATH 262",
+"title": "Introduction to Linear Algebra",
+"units": 3,
+"description": "Prerequisite: Completion of MATH 150B with a grade of “C” or better. Systems of linear equations, matrices, determinants, eigenvalues, vector spaces and linear transformations, as well as introduction to inner products on Rn and spectral theorem for symmetric matrices."
+},
+{
+"id": "MATH 320",
+"title": "Foundations of Higher Mathematics",
+"units": 3,
+"description": "Prerequisite: Completion of MATH 150B with a grade of “C” or better. The goal of this course is to help students transition from a primarily computational mode of doing mathematics to a more conceptual mode. The emphasis will be on proofs, which are taught in the context of elementary number theory, combinatorics and analysis; the language of sets, relations, order, equivalence classes, functions and cardinality is introduced. Students are expected to write large numbers of proofs and communicate mathematical ideas clearly."
+},
+{
+"id": "MATH 326",
+"title": "Discrete Mathematics",
+"units": 3,
+"description": "Prerequisites: ECE 320 or PHIL 230 ; Completion of MATH 150B with a grade of “C” or better. Propositional calculus, predicate calculus, set algebra, relations, functions, mappings, fields and number systems."
+},
+{
+"id": "MATH 340",
+"title": "Introduction to Probability and Statistics",
+"units": 4,
+"description": "Prerequisite: Completion of MATH 150B with a grade of “C” or better. Sample spaces, probability rules, independence, conditional probability, Bayes Theorem, discrete random variables (binomial, Poisson, geometric, negative binomial), continuous random variables (normal, gamma, exponential, uniform), expectations, moment generating functions, joint, conditional and marginal distributions and conditional expectations, linear combinations of random variables, sampling distributions, Central Limit Theorem, inference for single means and for one and two proportions, and least squares regression."
+},
+{
+"id": "MATH 444",
+"title": "Statistical Modeling",
+"units": 3,
+"description": "Prerequisite: MATH 340 . This course will cover the fundamental concepts of statistical model building, including inference, applied linear regression, multiple regression, prediction and variable selection, nonlinear and nonparametric regression, principal component analysis and factor analysis. Software and coding will be used to apply the theory to examples and real data sets, but no previous coding experience is required."
+},
+{
+"id": "MATH 445",
+"title": "Statistical Foundations to Machine Learning",
+"units": 3,
+"description": "Prerequisite: MATH 444 or MATH 440A or graduate standing with approval from the coordinator/instructor. This course will cover concepts of linear models and prediction models including generalized linear models, supervised and unsupervised learning such as classification techniques and clustering. It also includes missing data techniques and concepts of time-series analysis. Software and coding will be used to apply the theory to examples and real data sets. Available for graduate credit."
+},
+{
+"id": "MATH 481A",
+"title": "Numerical Analysis",
+"units": 3,
+"description": "Prerequisites: COMP 110/L ; Completion of MATH 262 with a grade of “C” or better. Techniques of applied mathematics, solution of equations, interpolation, numerical integration and numerical solution of differential equations. Available for graduate credit."
+},
+{
+"id": "MATH 482",
+"title": "Combinatorial Algorithms",
+"units": 3,
+"description": "Prerequisites: Completion of MATH 150B and MATH 262 with a grade of “C” or better; Some computer programming experience. Computer-oriented study of seminumerical and non-numerical algorithms. Sorting, tree searching, generation of combinatorial structures, algorithm proof techniques, best algorithms and programming complexity. Available for graduate credit."
+},
+{
+"id": "PHIL 230",
+"title": "Introduction to Formal Logic",
+"units": 3,
+"description": "Prerequisites: Completion of the lower division writing requirement; GE section B4 Mathematics/Quantitative Reasoning or MATH 210 . Introduction to modern deductive logic, including sentential and first-order logic. Students will learn how to translate from English to symbolic language, and will use truth tables, proofs, and other techniques to determine the validity of arguments and identify other logical properties. (Available for General Education, Basic Skills A3 Critical Thinking.)"
+},
+{
+"id": "PHYS 220A",
+"title": "Mechanics",
+"units": 3,
+"description": "Prerequisite: MATH 150A or MATH 255A ; Recommended Corequisite or Preparatory: MATH 150B or MATH 255B . Dynamics and statics of particles and rigid bodies, harmonic vibrations and fluid mechanics. (Available for General Education, B1 Physical Science. Students may satisfy the B3 Science Laboratory Activity requirement by completing PHYS 220AL .)"
+},
+{
+"id": "PHYS 220AL",
+"title": "Mechanics Lab",
+"units": 1,
+"description": "Prerequisite: MATH 150A or MATH 255A . Recommended Corequisite or Preparatory: MATH 150B or MATH 255B and PHYS 220A or PHYS 225 . 3 hours per week. (Available for General Education, B3 Science Laboratory Activity requirement provided PHYS 220A or PHYS 225 is also completed.)"
+},
+{
+"id": "PHYS 220B",
+"title": "Electricity and Magnetism",
+"units": 3,
+"description": "Prerequisites: PHYS 220A ; MATH 150B or MATH 255B . Recommended Corequisite or Preparatory: MATH 250 . Electric and magnetic fields, circuit theory and electromagnetic induction. (Available for General Education, B1 Physical Science. Students may satisfy the B3 Science Laboratory Activity requirement by completing PHYS 220BL .)"
+},
+{
+"id": "PHYS 220BL",
+"title": "Electricity and Magnetism Lab",
+"units": 1,
+"description": "Prerequisites: PHYS 220A or PHYS 225 ; MATH 150B or MATH 255B . Recommended Corequisite or Preparatory: MATH 250 ; PHYS 220B or PHYS 226 . 3 hours per week. (Available for General Education, B3 Science Laboratory Activity requirement provided PHYS 220B or PHYS 226 is also completed.)"
+}
+]
