@@ -174,3 +174,8 @@ Both scripts read CSUN's public class search and wait between requests. Please k
 
 Never commit a real degree report or text from one. `testdata/dpr_sample.txt` is made up, and so are the courses in the
 screenshots above.
+
+## License
+
+The code is available under the [MIT License](LICENSE). It does not cover CSUN's own material, such as the catalog text
+and class listings in `data/`.
